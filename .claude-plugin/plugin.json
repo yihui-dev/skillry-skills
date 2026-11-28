@@ -1,0 +1,14 @@
+{
+  "name": "skillry-skills",
+  "version": "1.0.0",
+  "description": "87 free curated creative Agent Skills by Skillry: 24 CreatorMotion B-roll effects, 30 LaunchMotion product launch scenes, editable PPT decks, websites, brand OG images, and launch videos.",
+  "author": {
+    "name": "Skillry",
+    "url": "https://skillry.dev"
+  },
+  "homepage": "https://skillry.dev/skills",
+  "repository": "https://github.com/yihui-dev/skillry-skills",
+  "license": "MIT",
+  "skills": "./skills",
+  "mcpServers": ".mcp.json"
+}

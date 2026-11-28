@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "skillry": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "skillry-cli@latest",
+        "mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,877 @@
+{
+  "version": "1.0.0",
+  "count": 87,
+  "website": "https://skillry.dev",
+  "skills": [
+    {
+      "slug": "bs-creatormotion-type-title-takeover",
+      "name": "CreatorMotion · Title Scene Takeover",
+      "zhName": "人物后大字接全屏宣言",
+      "group": "creatormotion",
+      "subCategory": "字幕排版",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-type-title-takeover",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-type-title-takeover"
+    },
+    {
+      "slug": "bs-creatormotion-cards-action-checklist",
+      "name": "CreatorMotion · Synchronized Action Checklist",
+      "zhName": "录屏操作同步勾选",
+      "group": "creatormotion",
+      "subCategory": "卡片列表",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-cards-action-checklist",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-cards-action-checklist"
+    },
+    {
+      "slug": "bs-creatormotion-type-keyword-caption",
+      "name": "CreatorMotion · Keyword Caption Build",
+      "zhName": "口播关键词双色字幕",
+      "group": "creatormotion",
+      "subCategory": "字幕排版",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-type-keyword-caption",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-type-keyword-caption"
+    },
+    {
+      "slug": "bs-creatormotion-type-topic-cloud",
+      "name": "CreatorMotion · Topic Cloud Behind Presenter",
+      "zhName": "人物后主题大字与术语云",
+      "group": "creatormotion",
+      "subCategory": "字幕排版",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-type-topic-cloud",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-type-topic-cloud"
+    },
+    {
+      "slug": "bs-creatormotion-split-phone-callouts",
+      "name": "CreatorMotion · Phone Feature Callouts",
+      "zhName": "手机功能标签强调",
+      "group": "creatormotion",
+      "subCategory": "口播分屏",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-split-phone-callouts",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-split-phone-callouts"
+    },
+    {
+      "slug": "bs-creatormotion-spotlight-region-callout",
+      "name": "CreatorMotion · Region Callout",
+      "zhName": "局部框选与连线注释",
+      "group": "creatormotion",
+      "subCategory": "焦点放大",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-spotlight-region-callout",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-spotlight-region-callout"
+    },
+    {
+      "slug": "bs-creatormotion-split-chart-swap",
+      "name": "CreatorMotion · Chart Presenter Swap",
+      "zhName": "图表与人物左右换位",
+      "group": "creatormotion",
+      "subCategory": "口播分屏",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-split-chart-swap",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-split-chart-swap"
+    },
+    {
+      "slug": "bs-creatormotion-cards-chat-stack",
+      "name": "CreatorMotion · Chat Message Stack",
+      "zhName": "聊天气泡逐条叠入",
+      "group": "creatormotion",
+      "subCategory": "卡片列表",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-cards-chat-stack",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-cards-chat-stack"
+    },
+    {
+      "slug": "bs-creatormotion-type-question-bubble",
+      "name": "CreatorMotion · Question Bubble Pause",
+      "zhName": "问句气泡与思考停顿",
+      "group": "creatormotion",
+      "subCategory": "字幕排版",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-type-question-bubble",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-type-question-bubble"
+    },
+    {
+      "slug": "bs-creatormotion-comparison-paired-swap",
+      "name": "CreatorMotion · Paired Result Swap",
+      "zhName": "修改前后成对替换",
+      "group": "creatormotion",
+      "subCategory": "数据对比",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-comparison-paired-swap",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-comparison-paired-swap"
+    },
+    {
+      "slug": "bs-creatormotion-type-copy-correction",
+      "name": "CreatorMotion · Copy Card Correction",
+      "zhName": "划错文案并替换正确表达",
+      "group": "creatormotion",
+      "subCategory": "字幕排版",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-type-copy-correction",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-type-copy-correction"
+    },
+    {
+      "slug": "bs-creatormotion-diagram-decompose-scan",
+      "name": "CreatorMotion · Decompose and Scan",
+      "zhName": "问题拆分与逐项巡检",
+      "group": "creatormotion",
+      "subCategory": "流程图解",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-diagram-decompose-scan",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-diagram-decompose-scan"
+    },
+    {
+      "slug": "bs-creatormotion-spotlight-metric-to-detail",
+      "name": "CreatorMotion · Metric to Interface Detail",
+      "zhName": "总体指标叠加后推进证据细节",
+      "group": "creatormotion",
+      "subCategory": "焦点放大",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-spotlight-metric-to-detail",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-spotlight-metric-to-detail"
+    },
+    {
+      "slug": "bs-creatormotion-pip-chat-response",
+      "name": "CreatorMotion · Chat Response Presenter",
+      "zhName": "聊天响应与圆形讲解窗",
+      "group": "creatormotion",
+      "subCategory": "画中画",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-pip-chat-response",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-pip-chat-response"
+    },
+    {
+      "slug": "bs-creatormotion-chapter-title-stamp",
+      "name": "CreatorMotion · Chapter Title Stamp",
+      "zhName": "倾斜标题落定",
+      "group": "creatormotion",
+      "subCategory": "章节导航",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-chapter-title-stamp",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-chapter-title-stamp"
+    },
+    {
+      "slug": "bs-creatormotion-diagram-timeline-nodes",
+      "name": "CreatorMotion · Timeline Node Reveal",
+      "zhName": "横向时间节点依次显现",
+      "group": "creatormotion",
+      "subCategory": "流程图解",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-diagram-timeline-nodes",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-diagram-timeline-nodes"
+    },
+    {
+      "slug": "bs-creatormotion-cards-card-counter",
+      "name": "CreatorMotion · Accumulating Cards and Counter",
+      "zhName": "卡片累积联动计数",
+      "group": "creatormotion",
+      "subCategory": "卡片列表",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-cards-card-counter",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-cards-card-counter"
+    },
+    {
+      "slug": "bs-creatormotion-collage-evidence-summary",
+      "name": "CreatorMotion · Evidence Wall Summary",
+      "zhName": "资料证据墙与总结标签",
+      "group": "creatormotion",
+      "subCategory": "证据拼贴",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-collage-evidence-summary",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-collage-evidence-summary"
+    },
+    {
+      "slug": "bs-creatormotion-chapter-character-reveal",
+      "name": "CreatorMotion · Chapter Character Reveal",
+      "zhName": "章节逐字显现",
+      "group": "creatormotion",
+      "subCategory": "章节导航",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-chapter-character-reveal",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-chapter-character-reveal"
+    },
+    {
+      "slug": "bs-creatormotion-transition-polygon-wipe",
+      "name": "CreatorMotion · Polygon Scene Wipe",
+      "zhName": "多边形遮罩过场",
+      "group": "creatormotion",
+      "subCategory": "场景转场",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-transition-polygon-wipe",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-transition-polygon-wipe"
+    },
+    {
+      "slug": "bs-creatormotion-comparison-calculation-roi",
+      "name": "CreatorMotion · Calculation to Return",
+      "zhName": "算式结果展开为回报对比",
+      "group": "creatormotion",
+      "subCategory": "数据对比",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-comparison-calculation-roi",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-comparison-calculation-roi"
+    },
+    {
+      "slug": "bs-creatormotion-comparison-line-trend",
+      "name": "CreatorMotion · Line and Trend Draw",
+      "zhName": "折线节点与趋势线逐点绘制",
+      "group": "creatormotion",
+      "subCategory": "数据对比",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-comparison-line-trend",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-comparison-line-trend"
+    },
+    {
+      "slug": "bs-creatormotion-comparison-feature-matrix",
+      "name": "CreatorMotion · Feature Matrix Reveal",
+      "zhName": "双方案维度表逐行补齐",
+      "group": "creatormotion",
+      "subCategory": "数据对比",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-comparison-feature-matrix",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-comparison-feature-matrix"
+    },
+    {
+      "slug": "bs-creatormotion-diagram-cycle-build",
+      "name": "CreatorMotion · Cycle Build and Close",
+      "zhName": "环形节点逐步搭建闭合",
+      "group": "creatormotion",
+      "subCategory": "流程图解",
+      "usesSkillryApi": false,
+      "path": "skills/bs-creatormotion-diagram-cycle-build",
+      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-diagram-cycle-build"
+    },
+    {
+      "slug": "bs-launchmotion-prompt-find-crumbles-ink",
+      "name": "LaunchMotion · Ink Dust Crumble",
+      "zhName": "化为墨尘",
+      "group": "launchmotion",
+      "subCategory": "提示词开场",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-prompt-find-crumbles-ink",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-prompt-find-crumbles-ink"
+    },
+    {
+      "slug": "bs-launchmotion-data-copper-device-orbits",
+      "name": "LaunchMotion · Portfolio Ring",
+      "zhName": "资产光环",
+      "group": "launchmotion",
+      "subCategory": "数据指标",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-data-copper-device-orbits",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-data-copper-device-orbits"
+    },
+    {
+      "slug": "bs-launchmotion-reveal-laptop-phone-terminal",
+      "name": "LaunchMotion · Every Device",
+      "zhName": "多端同步",
+      "group": "launchmotion",
+      "subCategory": "产品亮相",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-reveal-laptop-phone-terminal",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-reveal-laptop-phone-terminal"
+    },
+    {
+      "slug": "bs-launchmotion-cta-brush-wipe-sunset",
+      "name": "LaunchMotion · Brush Wipe Finale",
+      "zhName": "笔刷收尾",
+      "group": "launchmotion",
+      "subCategory": "结尾收口",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-cta-brush-wipe-sunset",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-cta-brush-wipe-sunset"
+    },
+    {
+      "slug": "bs-launchmotion-flow-galaxy-collapses-black",
+      "name": "LaunchMotion · Rocket Liftoff",
+      "zhName": "火箭升空",
+      "group": "launchmotion",
+      "subCategory": "流程转场",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-flow-galaxy-collapses-black",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-flow-galaxy-collapses-black"
+    },
+    {
+      "slug": "bs-launchmotion-type-demonstrate-parameter-system",
+      "name": "LaunchMotion · Dot Grid Moods",
+      "zhName": "点阵情绪",
+      "group": "launchmotion",
+      "subCategory": "字幕排版",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-type-demonstrate-parameter-system",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-type-demonstrate-parameter-system"
+    },
+    {
+      "slug": "bs-launchmotion-grid-angle-moodboards-hard",
+      "name": "LaunchMotion · Moodboard Snap",
+      "zhName": "情绪板拼合",
+      "group": "launchmotion",
+      "subCategory": "网格画廊",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-grid-angle-moodboards-hard",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-grid-angle-moodboards-hard"
+    },
+    {
+      "slug": "bs-launchmotion-ui-agent-shortlists-influencers",
+      "name": "LaunchMotion · Creator Outreach",
+      "zhName": "达人邀约",
+      "group": "launchmotion",
+      "subCategory": "界面特写",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-ui-agent-shortlists-influencers",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-ui-agent-shortlists-influencers"
+    },
+    {
+      "slug": "bs-launchmotion-grid-social-proof-wall",
+      "name": "LaunchMotion · Social Proof Wall",
+      "zhName": "社媒口碑墙",
+      "group": "launchmotion",
+      "subCategory": "网格画廊",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-grid-social-proof-wall",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-grid-social-proof-wall"
+    },
+    {
+      "slug": "bs-launchmotion-ui-tilted-wall-lifestyle",
+      "name": "LaunchMotion · Tilted Photo Wall",
+      "zhName": "倾斜照片墙",
+      "group": "launchmotion",
+      "subCategory": "界面特写",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-ui-tilted-wall-lifestyle",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-ui-tilted-wall-lifestyle"
+    },
+    {
+      "slug": "bs-launchmotion-cta-camera-pulls-back",
+      "name": "LaunchMotion · Gallery Pull-back",
+      "zhName": "画廊拉远",
+      "group": "launchmotion",
+      "subCategory": "结尾收口",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-cta-camera-pulls-back",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-cta-camera-pulls-back"
+    },
+    {
+      "slug": "bs-launchmotion-ui-warp-tunnel-verbs",
+      "name": "LaunchMotion · Warp Tunnel",
+      "zhName": "曲速隧道",
+      "group": "launchmotion",
+      "subCategory": "界面特写",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-ui-warp-tunnel-verbs",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-ui-warp-tunnel-verbs"
+    },
+    {
+      "slug": "bs-launchmotion-cta-closing-offer-agent",
+      "name": "LaunchMotion · Agent Sign-off",
+      "zhName": "智能体收工",
+      "group": "launchmotion",
+      "subCategory": "结尾收口",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-cta-closing-offer-agent",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-cta-closing-offer-agent"
+    },
+    {
+      "slug": "bs-launchmotion-cta-approach-call-action",
+      "name": "LaunchMotion · CTA Click",
+      "zhName": "点击按钮",
+      "group": "launchmotion",
+      "subCategory": "结尾收口",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-cta-approach-call-action",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-cta-approach-call-action"
+    },
+    {
+      "slug": "bs-launchmotion-data-corner-radius-drag",
+      "name": "LaunchMotion · Corner Radius Drag",
+      "zhName": "圆角拖拽",
+      "group": "launchmotion",
+      "subCategory": "数据指标",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-data-corner-radius-drag",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-data-corner-radius-drag"
+    },
+    {
+      "slug": "bs-launchmotion-flow-files-organize-themselves",
+      "name": "LaunchMotion · Photo Folders",
+      "zhName": "照片归档",
+      "group": "launchmotion",
+      "subCategory": "流程转场",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-flow-files-organize-themselves",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-flow-files-organize-themselves"
+    },
+    {
+      "slug": "bs-launchmotion-cta-finish-prompt-hand",
+      "name": "LaunchMotion · Prompt to Button",
+      "zhName": "提示变按钮",
+      "group": "launchmotion",
+      "subCategory": "结尾收口",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-cta-finish-prompt-hand",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-cta-finish-prompt-hand"
+    },
+    {
+      "slug": "bs-launchmotion-ui-you-keep-control",
+      "name": "LaunchMotion · Autopilot Switch",
+      "zhName": "自动驾驶开关",
+      "group": "launchmotion",
+      "subCategory": "界面特写",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-ui-you-keep-control",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-ui-you-keep-control"
+    },
+    {
+      "slug": "bs-launchmotion-data-content-sources-dragged",
+      "name": "LaunchMotion · Wired Sources",
+      "zhName": "数据源接线",
+      "group": "launchmotion",
+      "subCategory": "数据指标",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-data-content-sources-dragged",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-data-content-sources-dragged"
+    },
+    {
+      "slug": "bs-launchmotion-grid-pan-settles-embroidered",
+      "name": "LaunchMotion · Gallery Style Pan",
+      "zhName": "画廊风格巡游",
+      "group": "launchmotion",
+      "subCategory": "网格画廊",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-grid-pan-settles-embroidered",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-grid-pan-settles-embroidered"
+    },
+    {
+      "slug": "bs-launchmotion-data-channel-badges-orbit",
+      "name": "LaunchMotion · Model Badge Bloom",
+      "zhName": "模型徽章绽放",
+      "group": "launchmotion",
+      "subCategory": "数据指标",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-data-channel-badges-orbit",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-data-channel-badges-orbit"
+    },
+    {
+      "slug": "bs-launchmotion-ui-research-evidence-recreated",
+      "name": "LaunchMotion · Ad Remake",
+      "zhName": "爆款广告重做",
+      "group": "launchmotion",
+      "subCategory": "界面特写",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-ui-research-evidence-recreated",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-ui-research-evidence-recreated"
+    },
+    {
+      "slug": "bs-launchmotion-ui-blueprint-flash-authored",
+      "name": "LaunchMotion · Dot to Design",
+      "zhName": "一点成设计",
+      "group": "launchmotion",
+      "subCategory": "界面特写",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-ui-blueprint-flash-authored",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-ui-blueprint-flash-authored"
+    },
+    {
+      "slug": "bs-launchmotion-flow-presenter-slashes-out",
+      "name": "LaunchMotion · Presenter Shift",
+      "zhName": "主讲人宣言",
+      "group": "launchmotion",
+      "subCategory": "流程转场",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-flow-presenter-slashes-out",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-flow-presenter-slashes-out"
+    },
+    {
+      "slug": "bs-launchmotion-grid-what-will-you",
+      "name": "LaunchMotion · Hard-Cut Montage",
+      "zhName": "硬切蒙太奇",
+      "group": "launchmotion",
+      "subCategory": "网格画廊",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-grid-what-will-you",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-grid-what-will-you"
+    },
+    {
+      "slug": "bs-launchmotion-reveal-headline-generated-image",
+      "name": "LaunchMotion · Typed Scene",
+      "zhName": "文字变场景",
+      "group": "launchmotion",
+      "subCategory": "产品亮相",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-reveal-headline-generated-image",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-reveal-headline-generated-image"
+    },
+    {
+      "slug": "bs-launchmotion-prompt-waiting-guessing-forgetting",
+      "name": "LaunchMotion · Pain Words Crossed",
+      "zhName": "痛点划掉",
+      "group": "launchmotion",
+      "subCategory": "提示词开场",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-prompt-waiting-guessing-forgetting",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-prompt-waiting-guessing-forgetting"
+    },
+    {
+      "slug": "bs-launchmotion-reveal-sketch-pod-snaps",
+      "name": "LaunchMotion · Sketch to Scene",
+      "zhName": "草图成场景",
+      "group": "launchmotion",
+      "subCategory": "产品亮相",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-reveal-sketch-pod-snaps",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-reveal-sketch-pod-snaps"
+    },
+    {
+      "slug": "bs-launchmotion-type-opening-identity-handoff",
+      "name": "LaunchMotion · Name Roll",
+      "zhName": "名称滚动",
+      "group": "launchmotion",
+      "subCategory": "字幕排版",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-type-opening-identity-handoff",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-type-opening-identity-handoff"
+    },
+    {
+      "slug": "bs-launchmotion-prompt-whip-submit-smear",
+      "name": "LaunchMotion · Prompt Whip-Pan",
+      "zhName": "提示词甩镜",
+      "group": "launchmotion",
+      "subCategory": "提示词开场",
+      "usesSkillryApi": false,
+      "path": "skills/bs-launchmotion-prompt-whip-submit-smear",
+      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-prompt-whip-submit-smear"
+    },
+    {
+      "slug": "bs-paper-cutout-story-video",
+      "name": "Paper Cutout Story Video",
+      "zhName": "纸片拼贴故事视频",
+      "group": "video",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-paper-cutout-story-video",
+      "previewUrl": "https://skillry.dev/skills/bs-paper-cutout-story-video"
+    },
+    {
+      "slug": "bs-plush-crew-launch-video",
+      "name": "Plush Crew Launch Video",
+      "zhName": "毛绒团队发布短片",
+      "group": "video",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-plush-crew-launch-video",
+      "previewUrl": "https://skillry.dev/skills/bs-plush-crew-launch-video"
+    },
+    {
+      "slug": "bs-headspace-style-og",
+      "name": "Headspace Style OG Image",
+      "zhName": "Headspace 风格 OG 图生成",
+      "group": "image",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-headspace-style-og",
+      "previewUrl": "https://skillry.dev/skills/bs-headspace-style-og"
+    },
+    {
+      "slug": "bs-github-style-og",
+      "name": "GitHub Style OG Image",
+      "zhName": "GitHub 风格 OG 图生成",
+      "group": "image",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-github-style-og",
+      "previewUrl": "https://skillry.dev/skills/bs-github-style-og"
+    },
+    {
+      "slug": "bs-mixpanel-style-og",
+      "name": "Mixpanel Style OG Image",
+      "zhName": "Mixpanel 风格 OG 图生成",
+      "group": "image",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-mixpanel-style-og",
+      "previewUrl": "https://skillry.dev/skills/bs-mixpanel-style-og"
+    },
+    {
+      "slug": "bs-runway-style-og",
+      "name": "Runway Style OG Image",
+      "zhName": "Runway 风格 OG 图生成",
+      "group": "image",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-runway-style-og",
+      "previewUrl": "https://skillry.dev/skills/bs-runway-style-og"
+    },
+    {
+      "slug": "bs-intercom-style-og",
+      "name": "Intercom Style OG Image",
+      "zhName": "Intercom 风格 OG 图生成",
+      "group": "image",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-intercom-style-og",
+      "previewUrl": "https://skillry.dev/skills/bs-intercom-style-og"
+    },
+    {
+      "slug": "bs-raycast-style-og",
+      "name": "Raycast Style OG Image",
+      "zhName": "Raycast 风格 OG 图生成",
+      "group": "image",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-raycast-style-og",
+      "previewUrl": "https://skillry.dev/skills/bs-raycast-style-og"
+    },
+    {
+      "slug": "bs-ramp-style-og",
+      "name": "Ramp Style OG Image",
+      "zhName": "Ramp 风格 OG 图生成",
+      "group": "image",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-ramp-style-og",
+      "previewUrl": "https://skillry.dev/skills/bs-ramp-style-og"
+    },
+    {
+      "slug": "bs-discord-style-og",
+      "name": "Discord Style OG Image",
+      "zhName": "Discord 风格 OG 图生成",
+      "group": "image",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-discord-style-og",
+      "previewUrl": "https://skillry.dev/skills/bs-discord-style-og"
+    },
+    {
+      "slug": "bs-loom-style-og",
+      "name": "Loom Style OG Image",
+      "zhName": "Loom 风格 OG 图生成",
+      "group": "image",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-loom-style-og",
+      "previewUrl": "https://skillry.dev/skills/bs-loom-style-og"
+    },
+    {
+      "slug": "bs-retool-style-og",
+      "name": "Retool Style OG Image",
+      "zhName": "Retool 风格 OG 图生成",
+      "group": "image",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-retool-style-og",
+      "previewUrl": "https://skillry.dev/skills/bs-retool-style-og"
+    },
+    {
+      "slug": "bs-product-campaign-image",
+      "name": "Product Campaign Image",
+      "zhName": "商品营销图片",
+      "group": "image",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-product-campaign-image",
+      "previewUrl": "https://skillry.dev/skills/bs-product-campaign-image"
+    },
+    {
+      "slug": "bs-mint-marker-deck",
+      "name": "Mint Marker Deck",
+      "zhName": "薄荷手绘马克笔幻灯片",
+      "group": "presentation",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-mint-marker-deck",
+      "previewUrl": "https://skillry.dev/skills/bs-mint-marker-deck"
+    },
+    {
+      "slug": "bs-audio-report-deck",
+      "name": "Narrated Report Deck",
+      "zhName": "有声报告演示",
+      "group": "presentation",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-audio-report-deck",
+      "previewUrl": "https://skillry.dev/skills/bs-audio-report-deck"
+    },
+    {
+      "slug": "bs-spectrum-brand-strategy-deck",
+      "name": "Spectrum Brand Strategy Deck",
+      "zhName": "光谱色块品牌策略演示",
+      "group": "presentation",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-spectrum-brand-strategy-deck",
+      "previewUrl": "https://skillry.dev/skills/bs-spectrum-brand-strategy-deck"
+    },
+    {
+      "slug": "bs-lilac-pitch-deck",
+      "name": "Lilac Glass Pitch Deck",
+      "zhName": "丁香紫玻璃路演幻灯片",
+      "group": "presentation",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-lilac-pitch-deck",
+      "previewUrl": "https://skillry.dev/skills/bs-lilac-pitch-deck"
+    },
+    {
+      "slug": "bs-cobalt-serif-marketing-deck",
+      "name": "Cobalt Serif Marketing Deck",
+      "zhName": "钴蓝衬线营销演示",
+      "group": "presentation",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-cobalt-serif-marketing-deck",
+      "previewUrl": "https://skillry.dev/skills/bs-cobalt-serif-marketing-deck"
+    },
+    {
+      "slug": "bs-steel-curve-profile-deck",
+      "name": "Steel Curve Profile Deck",
+      "zhName": "钢蓝弧线公司简介幻灯片",
+      "group": "presentation",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-steel-curve-profile-deck",
+      "previewUrl": "https://skillry.dev/skills/bs-steel-curve-profile-deck"
+    },
+    {
+      "slug": "bs-blue-block-company-deck",
+      "name": "Blue Block Company Deck",
+      "zhName": "蓝色方块公司介绍幻灯片",
+      "group": "presentation",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-blue-block-company-deck",
+      "previewUrl": "https://skillry.dev/skills/bs-blue-block-company-deck"
+    },
+    {
+      "slug": "bs-tidal-service-playbook-deck",
+      "name": "Tidal Service Playbook Deck",
+      "zhName": "潮汐蓝服务培训手册演示",
+      "group": "presentation",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-tidal-service-playbook-deck",
+      "previewUrl": "https://skillry.dev/skills/bs-tidal-service-playbook-deck"
+    },
+    {
+      "slug": "bs-cobalt-ribbon-profile-deck",
+      "name": "Cobalt Ribbon Profile Deck",
+      "zhName": "钴蓝斜带企业介绍演示",
+      "group": "presentation",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-cobalt-ribbon-profile-deck",
+      "previewUrl": "https://skillry.dev/skills/bs-cobalt-ribbon-profile-deck"
+    },
+    {
+      "slug": "bs-lavender-editorial-team-deck",
+      "name": "Violet Editorial Team Deck",
+      "zhName": "紫罗兰编辑风团队介绍幻灯片",
+      "group": "presentation",
+      "subCategory": "",
+      "usesSkillryApi": true,
+      "path": "skills/bs-lavender-editorial-team-deck",
+      "previewUrl": "https://skillry.dev/skills/bs-lavender-editorial-team-deck"
+    },
+    {
+      "slug": "bs-mint-noir-saas-site",
+      "name": "Mint Noir SaaS Site",
+      "zhName": "薄荷暗夜软件产品官网",
+      "group": "html",
+      "subCategory": "",
+      "usesSkillryApi": false,
+      "path": "skills/bs-mint-noir-saas-site",
+      "previewUrl": "https://skillry.dev/skills/bs-mint-noir-saas-site"
+    },
+    {
+      "slug": "bs-ember-ebike-store",
+      "name": "Ember E-Bike Store",
+      "zhName": "橙焰电单车商店",
+      "group": "html",
+      "subCategory": "",
+      "usesSkillryApi": false,
+      "path": "skills/bs-ember-ebike-store",
+      "previewUrl": "https://skillry.dev/skills/bs-ember-ebike-store"
+    },
+    {
+      "slug": "bs-green-pharmacy-storefront",
+      "name": "Green Pharmacy Storefront",
+      "zhName": "清新绿药房商店",
+      "group": "html",
+      "subCategory": "",
+      "usesSkillryApi": false,
+      "path": "skills/bs-green-pharmacy-storefront",
+      "previewUrl": "https://skillry.dev/skills/bs-green-pharmacy-storefront"
+    },
+    {
+      "slug": "bs-marker-doodle-brand-studio",
+      "name": "Marker-Doodle Brand Studio",
+      "zhName": "马克笔涂鸦品牌工作室",
+      "group": "html",
+      "subCategory": "",
+      "usesSkillryApi": false,
+      "path": "skills/bs-marker-doodle-brand-studio",
+      "previewUrl": "https://skillry.dev/skills/bs-marker-doodle-brand-studio"
+    },
+    {
+      "slug": "bs-sticker-gifting-app-landing",
+      "name": "Sticker Gifting App Landing",
+      "zhName": "贴纸风赠礼应用网站",
+      "group": "html",
+      "subCategory": "",
+      "usesSkillryApi": false,
+      "path": "skills/bs-sticker-gifting-app-landing",
+      "previewUrl": "https://skillry.dev/skills/bs-sticker-gifting-app-landing"
+    },
+    {
+      "slug": "bs-tracklane-devtool-landing",
+      "name": "Tracklane Devtool Landing",
+      "zhName": "轨道协作落地站",
+      "group": "html",
+      "subCategory": "",
+      "usesSkillryApi": false,
+      "path": "skills/bs-tracklane-devtool-landing",
+      "previewUrl": "https://skillry.dev/skills/bs-tracklane-devtool-landing"
+    },
+    {
+      "slug": "bs-mono-designer-portfolio",
+      "name": "Mono Designer Portfolio",
+      "zhName": "黑白设计师作品集",
+      "group": "html",
+      "subCategory": "",
+      "usesSkillryApi": false,
+      "path": "skills/bs-mono-designer-portfolio",
+      "previewUrl": "https://skillry.dev/skills/bs-mono-designer-portfolio"
+    },
+    {
+      "slug": "bs-gridpaper-beverage-brand-site",
+      "name": "Grid-Paper Beverage Brand Site",
+      "zhName": "方格纸饮品品牌网站",
+      "group": "html",
+      "subCategory": "",
+      "usesSkillryApi": false,
+      "path": "skills/bs-gridpaper-beverage-brand-site",
+      "previewUrl": "https://skillry.dev/skills/bs-gridpaper-beverage-brand-site"
+    },
+    {
+      "slug": "bs-lime-frame-designer-portfolio",
+      "name": "Lime-Frame Designer Portfolio",
+      "zhName": "青柠边框设计师作品集",
+      "group": "html",
+      "subCategory": "",
+      "usesSkillryApi": false,
+      "path": "skills/bs-lime-frame-designer-portfolio",
+      "previewUrl": "https://skillry.dev/skills/bs-lime-frame-designer-portfolio"
+    },
+    {
+      "slug": "bs-royal-blue-pet-store",
+      "name": "Royal Blue Pet Store",
+      "zhName": "宝蓝宠物用品商店",
+      "group": "html",
+      "subCategory": "",
+      "usesSkillryApi": false,
+      "path": "skills/bs-royal-blue-pet-store",
+      "previewUrl": "https://skillry.dev/skills/bs-royal-blue-pet-store"
+    }
+  ]
+}
