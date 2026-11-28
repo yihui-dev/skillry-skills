@@ -84,3 +84,12 @@ Read the [style kit](references/style-kit.json), [compose guide](references/comp
 ## Package boundary
 
 Keep SKILL.md, scripts and references together. Include the shared runtime and required style resources. Examples, manifests, provider records, migration reports, previews and credentials do not belong in the installation ZIP. Use only references inside this Skill.
+
+---
+
+## More from Skillry
+
+This skill is part of the open-source free skills collection from [Skillry](https://skillry.dev).
+
+- Get a Skillry API key for one-click media generation or explore the full catalog at [skillry.dev](https://skillry.dev).
+- Connect Skillry MCP or browse all 87 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)

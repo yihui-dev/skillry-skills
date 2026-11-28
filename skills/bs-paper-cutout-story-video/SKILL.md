@@ -144,3 +144,12 @@ Run scripts with the project folder as the working directory, e.g.
   copies of an illustrator's artwork.
 - For health and science topics, keep advice general and accurate; do not
   give medical instructions beyond common public guidance.
+
+---
+
+## More from Skillry
+
+This skill is part of the open-source free skills collection from [Skillry](https://skillry.dev).
+
+- Get a Skillry API key for one-click media generation or explore the full catalog at [skillry.dev](https://skillry.dev).
+- Connect Skillry MCP or browse all 87 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)

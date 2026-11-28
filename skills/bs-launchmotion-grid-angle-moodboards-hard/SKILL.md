@@ -90,3 +90,12 @@ density, and the render takes longer.
 ## Check
 
 Inspect the frames at the start, the middle and the final hold. Fix any clipped or wrapping line by shortening the text, and any badly cropped picture by choosing a closer aspect ratio, then render again.
+
+---
+
+## Part of Skillry · LaunchMotion
+
+This skill is a free individual launch-video scene from **LaunchMotion** on [Skillry](https://skillry.dev).
+
+- Looking for the full **LaunchMotion** master library (end-to-end storyboard planning, multi-scene assembly, and beat-synced soundtrack)? Explore [skillry.dev](https://skillry.dev).
+- Connect Skillry MCP or browse all 87 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)

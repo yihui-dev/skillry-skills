@@ -157,3 +157,12 @@ inside its own container.
 Report the pages built, where the files are, which images were generated or
 supplied, and any interaction that is simulated locally rather than
 connected to a real service.
+
+---
+
+## More from Skillry
+
+This skill is a free open-source website template from [Skillry](https://skillry.dev).
+
+- Explore the full catalog of creative design, presentation, video, and web skills at [skillry.dev](https://skillry.dev).
+- Connect Skillry MCP or browse all 87 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)

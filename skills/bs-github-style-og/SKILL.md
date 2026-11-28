@@ -123,3 +123,12 @@ helper will not submit a replacement while its task record exists.
 Before delivery, run `scripts/validate-output.mjs` with `--require-format
 webp --require-16-9`. Visual review remains mandatory because a text scanner
 cannot read every glyph baked into a bitmap.
+
+---
+
+## More from Skillry
+
+This skill is part of the open-source free skills collection from [Skillry](https://skillry.dev).
+
+- Get a Skillry API key for one-click media generation or explore the full catalog at [skillry.dev](https://skillry.dev).
+- Connect Skillry MCP or browse all 87 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)

@@ -62,3 +62,12 @@ Follow [the image policy](references/image-policy.md) before adapting visual con
 ## Default material alignment
 
 The default overlay reads 100 percent, Collection reviewed, over an illustrative generated content collection. The camera destination [0.06, 0.47, 0.88, 0.38] and detail regions match that raster. Use current defaults.json for exact rectangle sizes, and update coordinates and metrics together when replacing the image.
+
+---
+
+## Part of Skillry · CreatorMotion
+
+This skill is a free individual motion effect from **CreatorMotion** on [Skillry](https://skillry.dev).
+
+- Looking for the full **CreatorMotion** master collection (122+ motion effects, automatic scene selection, and multi-clip assembly)? Explore [skillry.dev](https://skillry.dev).
+- Connect Skillry MCP or browse all 87 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)

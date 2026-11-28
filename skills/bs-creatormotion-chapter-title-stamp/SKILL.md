@@ -65,3 +65,12 @@ Follow [the image policy](references/image-policy.md) before adapting visual con
 ## Default material alignment
 
 The first title scene sits on the light-grey canvas grid in every style. The following scene uses the bundled next-scene-image raster; user imagery replaces that slot while editable titles and the transition remain separate.
+
+---
+
+## Part of Skillry · CreatorMotion
+
+This skill is a free individual motion effect from **CreatorMotion** on [Skillry](https://skillry.dev).
+
+- Looking for the full **CreatorMotion** master collection (122+ motion effects, automatic scene selection, and multi-clip assembly)? Explore [skillry.dev](https://skillry.dev).
+- Connect Skillry MCP or browse all 87 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)

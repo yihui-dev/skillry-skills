@@ -141,3 +141,12 @@ Report the folder with the single-file `<topic>-narrated.html`, `presentation.ht
 4. Keep the chosen style's look; do not mix styles or fall back to a generic template.
 5. Stage 1 ends with the user's review; Stage 2 only after their approval.
 6. The user picks the voice service (Skillry, ElevenLabs, HeyGen, or FAL) at the start; never choose or switch it for them.
+
+---
+
+## More from Skillry
+
+This skill is part of the open-source free skills collection from [Skillry](https://skillry.dev).
+
+- Get a Skillry API key for one-click media generation or explore the full catalog at [skillry.dev](https://skillry.dev).
+- Connect Skillry MCP or browse all 87 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)

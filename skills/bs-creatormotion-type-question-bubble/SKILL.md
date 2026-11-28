@@ -55,3 +55,12 @@ Smiley Sans (Deyi Hei) sets titles, copy and labels in every language, Latin and
 `thinker` supplies the generated raster thinking face. The continuous balloon body and tail remain one editable SVG path, while the character is an actual image. Do not substitute a text glyph or embedded SVG for the character image.
 
 Follow [the image policy](references/image-policy.md) before adapting visual content. Photos, covers, document imagery and chat avatars use actual raster assets. Without user references, reuse the generated defaults in [the slot map](references/default-image-slots.md); do not ask for every image. User-specified images replace the corresponding slots first. Keep typography, vector diagrams, masks and movement editable in HyperFrames. New image subjects require the available image-generation tool (image2 when exposed), with actual provider/model provenance; no silent HTML substitute. Required presenter video and aligned alpha mattes remain separate inputs.
+
+---
+
+## Part of Skillry · CreatorMotion
+
+This skill is a free individual motion effect from **CreatorMotion** on [Skillry](https://skillry.dev).
+
+- Looking for the full **CreatorMotion** master collection (122+ motion effects, automatic scene selection, and multi-clip assembly)? Explore [skillry.dev](https://skillry.dev).
+- Connect Skillry MCP or browse all 87 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)

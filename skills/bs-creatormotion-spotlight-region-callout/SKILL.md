@@ -61,3 +61,12 @@ Follow [the image policy](references/image-policy.md) before adapting visual con
 ## Default material alignment
 
 The default region [0.274, 0.225, 0.49, 0.21] aligns with the generated working brief. Keep the document as a complete raster plane; recalibrate the normalized rectangle when replacing its screenshot. Input strings cannot edit words already embedded in the raster.
+
+---
+
+## Part of Skillry · CreatorMotion
+
+This skill is a free individual motion effect from **CreatorMotion** on [Skillry](https://skillry.dev).
+
+- Looking for the full **CreatorMotion** master collection (122+ motion effects, automatic scene selection, and multi-clip assembly)? Explore [skillry.dev](https://skillry.dev).
+- Connect Skillry MCP or browse all 87 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)

@@ -119,3 +119,12 @@ Deliver the approved images, a short usage note for each placement, the prompt a
 - Do not infer protected traits or create deceptive before-and-after evidence.
 - Do not overwrite source images. Preserve originals and save every approved variant separately.
 - Do not expose `SKILLRY_API_KEY`, request headers, or secret-bearing logs.
+
+---
+
+## More from Skillry
+
+This skill is part of the open-source free skills collection from [Skillry](https://skillry.dev).
+
+- Get a Skillry API key for one-click media generation or explore the full catalog at [skillry.dev](https://skillry.dev).
+- Connect Skillry MCP or browse all 87 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)

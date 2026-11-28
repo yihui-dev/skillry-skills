@@ -236,3 +236,12 @@ Keep the lime outer frame, white rounded canvas, central portrait and restrained
 ## Interior page depth
 
 Read references/interior-pages.md. Preserve the complete page-specific content, image roles, selection states and contextual actions in the working template. Do not reduce inner pages to a heading and a few summary sentences.
+
+---
+
+## More from Skillry
+
+This skill is a free open-source website template from [Skillry](https://skillry.dev).
+
+- Explore the full catalog of creative design, presentation, video, and web skills at [skillry.dev](https://skillry.dev).
+- Connect Skillry MCP or browse all 87 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)

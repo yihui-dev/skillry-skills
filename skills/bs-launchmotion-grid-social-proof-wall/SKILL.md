@@ -93,3 +93,12 @@ Before rendering, ask the user whether they want 1080p or 4K. If they do not say
 ## Check
 
 Look at the first, middle and last frames of the render. Every tile should be the post itself (no sign-in prompt, cookie banner or blank player), the headline should be on one line, and nothing should be cut off at the frame edges. Replace or drop any bad tile, rebuild and render again.
+
+---
+
+## Part of Skillry · LaunchMotion
+
+This skill is a free individual launch-video scene from **LaunchMotion** on [Skillry](https://skillry.dev).
+
+- Looking for the full **LaunchMotion** master library (end-to-end storyboard planning, multi-scene assembly, and beat-synced soundtrack)? Explore [skillry.dev](https://skillry.dev).
+- Connect Skillry MCP or browse all 87 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)
