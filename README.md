@@ -2,6 +2,29 @@
   <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
 </p>
 
+<p align="center">
+  <a href="https://skillry.dev/pricing?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=skillry-skills_xmas2026&amp;utm_content=hero_banner">
+    <img src="assets/skillry-xmas-upgrade-hero.png" alt="Skillry Christmas Sale — Upgrade from 87 Free Skills to 920+ at 50% Off" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://skillry.dev/pricing?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=skillry-skills_xmas2026&amp;utm_content=hero_cta"><img src="assets/cta-claim-en.png" alt="Claim 50% Off — Lifetime $124.50" height="46"></a>
+  &nbsp;
+  <a href="https://skillry.dev/skills?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=skillry-skills_xmas2026&amp;utm_content=free_cta"><img src="assets/cta-browse-all-en.png" alt="Browse All 920+ Skills" height="46"></a>
+</p>
+
+> **Christmas Sale · 50% Off Auto-Applied at Checkout (No Code Needed)** — Ends **Jan 3 at 11:59 PM PT** (Jan 4 at 16:00 Beijing Time) · Upgrade from this 87-skill MIT starter pack to the complete **920+ Skills** & **35+ AI models** library
+
+| Plan | Christmas Price | What You Unlock | Action |
+| --- | --- | --- | --- |
+| **Founding Lifetime** `BEST VALUE` | **`$124.50` once** ~~`$249`~~ | All **920+ Pro Skills** + every future Pro release + **3,000 permanent AI credits** (never expire) | [**Claim 50% Off →**](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=skillry-skills_xmas2026&utm_content=hero_cta) |
+| **Pro + AI Monthly** `50% OFF` | **`$9.95` first month** ~~`$19.90/mo`~~ | Full **920+ Skills** library + **500 AI credits/mo** across 35+ AI video & image models | [**Start for $9.95 →**](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=skillry-skills_xmas2026&utm_content=hero_cta) |
+| **Pro Skills Only** `50% OFF` | **`$39.50` first year** ~~`$79/yr`~~ | Full **920+ Skills** library with annual updates | [**Get Annual 50% Off →**](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=skillry-skills_xmas2026&utm_content=hero_cta) |
+| **This Free Open-Source Repo** `MIT` | **`$0`** | **87 Free MIT Skills** right here via `npx skills add yihui-dev/skillry-skills` | [**Browse All 920+ →**](https://skillry.dev/skills?utm_source=github&utm_medium=readme&utm_campaign=skillry-skills_xmas2026&utm_content=free_cta) |
+
+---
+
 # Skillry Skills — 87 Free Creative Agent Skills
 
 [![Skills](https://img.shields.io/badge/Free_Skills-87-141413?style=flat-square)](https://skillry.dev/skills)
@@ -14,7 +37,7 @@ Give your AI coding agent real design taste. This is the official open-source co
 
 Works with **Claude Code**, **Codex CLI**, **Cursor**, **OpenClaw**, **Gemini CLI**, **Antigravity**, **VS Code**, and any agent supporting the open `SKILL.md` specification.
 
-> Looking for the complete **635+ creative Skills** catalog (including the full **122-effect CreatorMotion** master library and **209-scene LaunchMotion** master library)? Browse at **[skillry.dev/skills](https://skillry.dev/skills)** or connect **[Skillry MCP](https://github.com/yihui-dev/skillry-mcp)**.
+> Looking for the complete **920+ creative Skills** catalog (including the full **122-effect CreatorMotion** master library and **209-scene LaunchMotion** master library)? Browse at **[skillry.dev/skills](https://skillry.dev/skills?utm_source=github&utm_medium=readme&utm_campaign=skillry-skills_xmas2026&utm_content=free_cta)** or connect **[Skillry MCP](https://github.com/yihui-dev/skillry-mcp)** — **Christmas Sale 50% off through Jan 3** at **[skillry.dev/pricing](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=skillry-skills_xmas2026&utm_content=hero_cta)**
 
 ---
 
@@ -32,7 +55,7 @@ npx skills add yihui-dev/skillry-skills --skill bs-launchmotion-grid-social-proo
 npx skills add yihui-dev/skillry-skills --skill bs-headspace-style-og
 ```
 
-### Connect Skillry MCP (Discover & Install All 635+ Skills + Media Relay)
+### Connect Skillry MCP (Discover & Install All 920+ Skills + Media Relay)
 
 ```json
 {
@@ -144,7 +167,8 @@ Every deck generates an interactive browser presentation that exports cleanly to
 
 ## Links & Support
 
-- **Full 635+ Skill Catalog**: https://skillry.dev/skills
+- **Christmas Sale (50% Off until Jan 3)**: https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=skillry-skills_xmas2026&utm_content=hero_cta
+- **Full 920+ Skill Catalog**: https://skillry.dev/skills?utm_source=github&utm_medium=readme&utm_campaign=skillry-skills_xmas2026&utm_content=free_cta
 - **Skillry MCP Server**: https://github.com/yihui-dev/skillry-mcp
 - **Documentation**: https://skillry.dev/learn/reference/skillry-mcp
 - **Support**: support@skillry.dev
