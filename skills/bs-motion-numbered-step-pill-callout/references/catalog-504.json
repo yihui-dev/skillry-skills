@@ -1,0 +1,128 @@
+{
+  "version": "4.2.0",
+  "total": 1,
+  "counts": {
+    "new": 1,
+    "needs_presenter": 1,
+    "broll_fit": {
+      "A": 1
+    }
+  },
+  "categories": {
+    "overlay": "Talking-head animations"
+  },
+  "items": [
+    {
+      "index": 72,
+      "slug": "bs-motion-numbered-step-pill-callout",
+      "source_type": "new",
+      "family": "Motion",
+      "name": "Numbered Step Pill",
+      "cat": "overlay",
+      "layer": "overlay",
+      "desc": "A numbered step pill lands at lower left over the presenter and advances to the next step.",
+      "default_style": "pitch-neon-lime",
+      "needs_presenter": true,
+      "merged_from": [],
+      "origin_style": "pure-bw",
+      "beats": [
+        "steps",
+        "chapter-title"
+      ],
+      "render": "local",
+      "broll_fit": "A",
+      "fit_note": "Introduce the current step within a known sequence. Use the actual step index and total to set progress.",
+      "shape": {
+        "items": 0,
+        "nums": 2,
+        "textKeys": 2,
+        "imageSlots": [],
+        "duration": 6.4,
+        "longestText": 18,
+        "totalText": 29,
+        "needsSource": false,
+        "requires": [
+          "stepNum",
+          "calloutText",
+          "subTag",
+          "totalSteps"
+        ],
+        "optionalCopy": [],
+        "uses": "presenter",
+        "requiredImages": [],
+        "optionalImages": [],
+        "limits": {},
+        "params": [],
+        "exact": false
+      },
+      "mode": "parametric",
+      "aspects": [
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4"
+      ],
+      "direction": {
+        "id": 72,
+        "terms": [
+          "step number",
+          "step two"
+        ],
+        "role": "sequence",
+        "frame": "rail",
+        "background": "plain",
+        "alternate": "plain",
+        "portrait": "native",
+        "move": "The number is the event. It stands on the progress rule at nearly full frame height, rolls over along the slant of the lettering, and the take cuts closer on the frame it lands. The rule moves with the roll and stops on the true fraction. Then the line rises out of the rule and lifts the number into its final seat. The first step has no earlier number, so it arrives once and does not roll. Above twenty-four steps the fraction is left out.",
+        "sync": "Name the current task as its number arrives and its progress segment fills. Leave the overall count visible.",
+        "light": {
+          "wide": "e",
+          "tall": "s",
+          "cue": 0.32,
+          "span": 5.18,
+          "action": "progress reaches the checked step"
+        },
+        "settings": [
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain"
+        ]
+      }
+    }
+  ],
+  "styles": {
+    "default": "pitch-neon-lime",
+    "light": "frosted-white",
+    "choices": [
+      "black-grid-white",
+      "pure-bw",
+      "dark-yellow-grid",
+      "frosted-white",
+      "craft-green-mat",
+      "ice-blue-lab",
+      "wallstreet-crimson-gold",
+      "sandbox-mint-stack",
+      "pitch-neon-lime",
+      "walnut-studio-cyan",
+      "noir-crimson-spec",
+      "paper-ink-orange",
+      "grunge-vintage-sand",
+      "studio-silver-noir",
+      "cobalt-course",
+      "terracotta-desk-grid"
+    ]
+  }
+}

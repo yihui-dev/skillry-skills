@@ -196,4 +196,4 @@ way in the generated project.
 This skill is a free open-source website template from [Skillry](https://skillry.dev).
 
 - Explore the full catalog of creative design, presentation, video, and web skills at [skillry.dev](https://skillry.dev).
-- Connect Skillry MCP or browse all 87 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)
+- Connect Skillry MCP or browse all 53 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)

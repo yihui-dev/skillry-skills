@@ -3,7 +3,7 @@
 
 Reads `catalog.json` (source of truth for skill ordering & group membership) and
 `scripts/media-manifest.json` (preview media URLs & localized titles), preserves
-the top and bottom prose sections of both READMEs, and validates all 87 cards.
+the top and bottom prose sections of both READMEs, and validates all 53 cards.
 """
 import html
 import json
@@ -16,68 +16,57 @@ MANIFEST_PATH = ROOT / 'scripts' / 'media-manifest.json'
 
 SECTIONS = [
     {
-        'group': 'creatormotion',
-        'en_heading': '### 1. CreatorMotion — Explanatory B-Roll Effects (24 / 122)',
+        'group': 'motion',
+        'en_heading': '### 1. Skillry Motion — Motion Graphics & B-Roll Shots (20 / 505)',
         'en_intro': (
-            '24 hand-picked single effects covering all 10 CreatorMotion categories '
-            '(typography, comparisons, diagrams, card stacks, spotlights, chapter navigation, '
-            'split layouts, collages, picture-in-picture, and transitions). Need all '
-            '**122 effects** in one master Skill? See '
-            '**[CreatorMotion Complete Library](https://skillry.dev/skills/bs-creatormotion)**.'
+            'All **20 free Skillry Motion v3 shots** from '
+            '**[skillry.dev/motion-skill](https://skillry.dev/motion-skill)** — spanning '
+            'talking-head overlays, animated charts, kinetic typography, product UI demos, '
+            'diagrams, chapters, and closing CTAs. Each shot renders locally in up to 4K '
+            'across 16 visual styles and 4 aspect ratios (`16:9`, `9:16`, `4:3`, `3:4`) '
+            'with HyperFrames and zero per-render fees. Need all **505 shots** in '
+            'one master Skill? See '
+            '**[Skillry Motion Complete Library](https://skillry.dev/motion-skill)**.'
         ),
-        'zh_heading': '### 1. CreatorMotion · 自媒体视频动效（24 / 122）',
+        'zh_heading': '### 1. Skillry Motion · 动效与 B-Roll 镜头（20 / 505）',
         'zh_intro': (
-            '覆盖全部 10 大动效分类（字幕排版、数据对比、流程图解、卡片列表、焦点放大、'
-            '章节导航、口播分屏、证据拼贴、画中画、场景转场）。解锁全部 **122 个动效主技能** '
-            '请见 **[CreatorMotion 完整动效库](https://skillry.dev/zh/skills/bs-creatormotion)**。'
-        ),
-    },
-    {
-        'group': 'launchmotion',
-        'en_heading': '### 2. LaunchMotion — Product Launch Video Scenes (30 / 209)',
-        'en_intro': (
-            '30 hand-picked editable launch-film scenes across all 8 LaunchMotion modules '
-            '(prompt hooks, kinetic typography, product reveals, UI close-ups, workflow '
-            'transitions, data metrics, social-proof & gallery grids, and CTA finales). '
-            'Need all **209 scenes**? See '
-            '**[LaunchMotion Full Library](https://skillry.dev/skills/bs-launchmotion)**.'
-        ),
-        'zh_heading': '### 2. LaunchMotion · 产品发布片镜头（30 / 209）',
-        'zh_intro': (
-            '覆盖全部 8 大发布片模块（提示词开场、动能大字、产品亮相、界面特写、流程转场、'
-            '数据指标、网格与口碑墙、结尾收口）。解锁全部 **209 个镜头** 请见 '
-            '**[LaunchMotion 发布动效全集](https://skillry.dev/zh/skills/bs-launchmotion)**。'
+            '完整收录官网 **[skillry.dev/zh/motion-skill](https://skillry.dev/zh/motion-skill)** '
+            '全部 **20 个免费最新 v3 版 Skillry Motion 动效镜头**，覆盖口播叠加、动态图表、'
+            '动态文字与标题、产品界面演示、图解流程、章节转场与结尾 CTA，支持 '
+            '16 套视觉风格与 4 种画幅（`16:9`、`9:16`、`4:3`、`3:4`），基于 '
+            'HyperFrames 本地直出最高 4K MP4、零按次渲染费。解锁全部 **505 个镜头主技能** '
+            '请见 **[Skillry Motion 完整动效库](https://skillry.dev/zh/motion-skill)**。'
         ),
     },
     {
         'group': 'video',
-        'en_heading': '### 3. Full Launch & Story Videos (2 · API Key Ready)',
+        'en_heading': '### 2. Full Launch & Story Videos (2 · API Key Ready)',
         'en_intro': None,
-        'zh_heading': '### 3. 整片视频工作流（2 个 · 支持 API Key 按次计费）',
+        'zh_heading': '### 2. 整片视频工作流（2 个 · 支持 API Key 按次计费）',
         'zh_intro': None,
     },
     {
         'group': 'image',
-        'en_heading': '### 4. Brand OG Images & Campaign Visuals (11 · API Key Ready)',
+        'en_heading': '### 3. Brand OG Images & Campaign Visuals (11 · API Key Ready)',
         'en_intro': None,
-        'zh_heading': '### 4. 品牌 OG 图与商品营销图（11 个 · 支持 API Key 按次计费）',
+        'zh_heading': '### 3. 品牌 OG 图与商品营销图（11 个 · 支持 API Key 按次计费）',
         'zh_intro': None,
     },
     {
         'group': 'presentation',
-        'en_heading': '### 5. Editable Presentation / PPTX Decks (10 · API Key Ready)',
+        'en_heading': '### 4. Editable Presentation / PPTX Decks (10 · API Key Ready)',
         'en_intro': (
             'Every deck generates an interactive browser presentation that exports cleanly '
             'to native `.pptx`.'
         ),
-        'zh_heading': '### 5. 可编辑 PPT 幻灯片（10 套 · 支持 API Key 生配图）',
+        'zh_heading': '### 4. 可编辑 PPT 幻灯片（10 套 · 支持 API Key 生配图）',
         'zh_intro': '所有演示文稿均支持在浏览器内直接编辑，并一键导出原生可编辑 `.pptx` 文件。',
     },
     {
         'group': 'html',
-        'en_heading': '### 6. Offline-Ready Website Templates (10 · Zero-Key)',
+        'en_heading': '### 5. Offline-Ready Website Templates (10 · Zero-Key)',
         'en_intro': None,
-        'zh_heading': '### 6. 高颜值离线网页模板（10 套 · 零依赖本地运行）',
+        'zh_heading': '### 5. 高颜值离线网页模板（10 套 · 零依赖本地运行）',
         'zh_intro': None,
     },
 ]
@@ -145,15 +134,18 @@ def splice_readme(path: Path, start_marker: str, end_marker: str, body: str) -> 
 def validate(text: str, catalog_skills: list[dict], manifest_by_slug: dict[str, dict], zh: bool, label: str) -> None:
     assert '| Skill | Slug |' not in text, f'{label}: legacy EN table still present'
     assert '| 技能名称 | Slug |' not in text, f'{label}: legacy ZH table still present'
-    assert text.count('<table>') == 6 and text.count('</table>') == 6, f'{label}: table tag mismatch'
+    expected_tables = len(SECTIONS)
+    assert text.count('<table>') == expected_tables and text.count('</table>') == expected_tables, f'{label}: table tag mismatch'
     assert text.count('<tr>') == text.count('</tr>'), f'{label}: tr tag mismatch'
     assert text.count('<td ') == text.count('</td>'), f'{label}: td tag mismatch'
     assert text.count('<a ') == text.count('</a>'), f'{label}: anchor tag mismatch'
     assert text.count('<b>') == text.count('</b>'), f'{label}: bold tag mismatch'
     assert '/Users/' not in text and '/Volumes/' not in text, f'{label}: local path leaked'
+    for retired in ('CreatorMotion', 'LaunchMotion', 'bs-creatormotion', 'bs-launchmotion', '920+', '87 Free', '87 个', '87 款'):
+        assert retired not in text, f'{label}: retired reference {retired!r} still present'
 
-    imgs = re.findall(r'<img src="([^"]+)"', text)
-    assert len(imgs) == len(catalog_skills) == 87, f'{label}: expected 87 images, got {len(imgs)}'
+    skill_imgs = [src for src in re.findall(r'<img src="([^"]+)"', text) if not src.startswith('assets/')]
+    assert len(skill_imgs) == len(catalog_skills) == 53, f'{label}: expected 53 skill images, got {len(skill_imgs)}'
     for s in catalog_skills:
         slug = s['slug']
         expected_href = skill_url(slug, zh)
@@ -173,13 +165,13 @@ def main() -> None:
     catalog_skills = catalog['skills']
     manifest_by_slug = {item['slug']: item for item in manifest['items']}
 
-    assert len(catalog_skills) == 87, f'Expected 87 catalog skills, got {len(catalog_skills)}'
+    assert len(catalog_skills) == 53, f'Expected 53 catalog skills, got {len(catalog_skills)}'
     assert set(manifest_by_slug) == {s['slug'] for s in catalog_skills}, 'Catalog/manifest slug mismatch'
 
     en_body = render_sections(catalog_skills, manifest_by_slug, zh=False)
     en_text = splice_readme(
         ROOT / 'README.md',
-        '## Included Free Skills (87 Total)',
+        '## Included Free Skills (53 Total)',
         '## Links & Support',
         en_body,
     )
@@ -188,13 +180,13 @@ def main() -> None:
     zh_body = render_sections(catalog_skills, manifest_by_slug, zh=True)
     zh_text = splice_readme(
         ROOT / 'README.zh-CN.md',
-        '## 包含的 87 个免费技能清单',
+        '## 包含的 53 个免费技能清单',
         '## 相关链接与支持',
         zh_body,
     )
     validate(zh_text, catalog_skills, manifest_by_slug, zh=True, label='README.zh-CN.md')
 
-    print('PASS: Built & validated README.md and README.zh-CN.md (87 cards each, 6 sections, 3-col grids).')
+    print(f'PASS: Built & validated README.md and README.zh-CN.md ({len(catalog_skills)} cards each, {len(SECTIONS)} sections, 3-col grids).')
 
 
 if __name__ == '__main__':

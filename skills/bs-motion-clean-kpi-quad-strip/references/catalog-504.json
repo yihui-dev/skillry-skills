@@ -1,0 +1,138 @@
+{
+  "version": "4.2.0",
+  "total": 1,
+  "counts": {
+    "new": 1,
+    "needs_presenter": 0,
+    "broll_fit": {
+      "A": 1
+    }
+  },
+  "categories": {
+    "data": "Data and charts"
+  },
+  "items": [
+    {
+      "index": 9,
+      "slug": "bs-motion-clean-kpi-quad-strip",
+      "source_type": "new",
+      "family": "Motion",
+      "name": "KPI Quad Strip",
+      "cat": "data",
+      "layer": "full",
+      "desc": "Four big numbers count up side by side, then one stacked bar shows the mix behind them.",
+      "default_style": "pitch-neon-lime",
+      "needs_presenter": false,
+      "merged_from": [],
+      "origin_style": "ice-blue-lab",
+      "beats": [
+        "number",
+        "chart"
+      ],
+      "render": "local",
+      "broll_fit": "A",
+      "fit_note": "Four independent measures sit above a separate distribution. Check which numbers form the whole before using the bottom strip.",
+      "shape": {
+        "items": 4,
+        "nums": 11,
+        "textKeys": 2,
+        "imageSlots": [],
+        "duration": 6.6,
+        "longestText": 15,
+        "totalText": 154,
+        "needsSource": false,
+        "requires": [
+          "titleLine1",
+          "titleLine2",
+          "kpis",
+          "sectionTitle",
+          "segments"
+        ],
+        "optionalCopy": [],
+        "uses": "none",
+        "requiredImages": [],
+        "optionalImages": [],
+        "limits": {
+          "kpis": [
+            1,
+            4
+          ],
+          "segments": [
+            1,
+            5
+          ]
+        },
+        "params": [],
+        "exact": false
+      },
+      "mode": "parametric",
+      "aspects": [
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4"
+      ],
+      "direction": {
+        "id": 9,
+        "terms": [
+          "four metrics",
+          "four indicators"
+        ],
+        "role": "readout",
+        "frame": "rail",
+        "background": "plain",
+        "alternate": "plain",
+        "portrait": "native",
+        "move": "Give the first number the whole frame. Bring the title down on it like a press so it is flattened into one full-width band, then cut the band in true proportion. Every other number stands up on its own slab, as large as its share allows, and the slab gives under it.",
+        "sync": "Establish each reading before discussing the split. Match the spoken category to its segment in the lower bar.",
+        "light": {
+          "wide": "i",
+          "tall": "i",
+          "cue": 0.6,
+          "span": 5.35,
+          "action": "readings reconcile with the whole"
+        },
+        "settings": [
+          "grid",
+          "plain",
+          "draft",
+          "plain",
+          "draft",
+          "dots",
+          "rules",
+          "stage",
+          "plain",
+          "linen",
+          "plain",
+          "paper",
+          "print",
+          "metal",
+          "contour",
+          "grid"
+        ]
+      }
+    }
+  ],
+  "styles": {
+    "default": "pitch-neon-lime",
+    "light": "frosted-white",
+    "choices": [
+      "black-grid-white",
+      "pure-bw",
+      "dark-yellow-grid",
+      "frosted-white",
+      "craft-green-mat",
+      "ice-blue-lab",
+      "wallstreet-crimson-gold",
+      "sandbox-mint-stack",
+      "pitch-neon-lime",
+      "walnut-studio-cyan",
+      "noir-crimson-spec",
+      "paper-ink-orange",
+      "grunge-vintage-sand",
+      "studio-silver-noir",
+      "cobalt-course",
+      "terracotta-desk-grid"
+    ]
+  }
+}

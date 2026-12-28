@@ -1,0 +1,127 @@
+{
+  "version": "4.2.0",
+  "total": 1,
+  "counts": {
+    "cm": 1,
+    "needs_presenter": 0,
+    "broll_fit": {
+      "A": 1
+    }
+  },
+  "categories": {
+    "comparison": "Comparison"
+  },
+  "items": [
+    {
+      "index": 281,
+      "slug": "bs-motion-comparison-feature-matrix",
+      "source_type": "cm",
+      "family": "CreatorMotion",
+      "name": "Feature Matrix Reveal",
+      "cat": "comparison",
+      "layer": "full",
+      "desc": "Two options side by side; each row names a dimension, then both values land on one line.",
+      "default_style": "pitch-neon-lime",
+      "needs_presenter": false,
+      "merged_from": [],
+      "origin_style": "frosted-white",
+      "beats": [
+        "contrast",
+        "list",
+        "product-ui"
+      ],
+      "render": "local",
+      "broll_fit": "A",
+      "fit_note": "Compare equivalent fields across actual options. Keep prices, seats and setup durations in separate rows and choose emphasis from the script.",
+      "shape": {
+        "items": 3,
+        "nums": 5,
+        "textKeys": 0,
+        "imageSlots": [],
+        "duration": 8,
+        "longestText": 9,
+        "totalText": 71,
+        "needsSource": false,
+        "requires": [
+          "options",
+          "rows"
+        ],
+        "optionalCopy": [],
+        "uses": "none",
+        "requiredImages": [],
+        "optionalImages": [],
+        "limits": {},
+        "params": [],
+        "exact": false
+      },
+      "mode": "parametric",
+      "aspects": [
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4"
+      ],
+      "direction": {
+        "id": 281,
+        "terms": [
+          "compare plans",
+          "feature matrix"
+        ],
+        "role": "readout",
+        "frame": "rail",
+        "background": "plain",
+        "alternate": "plain",
+        "portrait": "native",
+        "move": "Two walls slam together under the option names, then split into rows with the dimensions standing between them. In every row both values rush in, crush the word and bounce back, and the side set by accentOption ends further forward each time before it shoves the whole front. Use accentOption 0 or 1 to follow the brief, or -1 for a neutral matrix with an even front.",
+        "sync": "Compare one feature across the options before moving down. Name the choice after the deciding row is clear.",
+        "light": {
+          "wide": "i",
+          "tall": "i",
+          "cue": 0.54,
+          "span": 6.2,
+          "action": "selected feature remains"
+        },
+        "settings": [
+          "grid",
+          "plain",
+          "draft",
+          "plain",
+          "draft",
+          "dots",
+          "rules",
+          "stage",
+          "plain",
+          "linen",
+          "plain",
+          "paper",
+          "print",
+          "metal",
+          "contour",
+          "grid"
+        ]
+      }
+    }
+  ],
+  "styles": {
+    "default": "pitch-neon-lime",
+    "light": "frosted-white",
+    "choices": [
+      "black-grid-white",
+      "pure-bw",
+      "dark-yellow-grid",
+      "frosted-white",
+      "craft-green-mat",
+      "ice-blue-lab",
+      "wallstreet-crimson-gold",
+      "sandbox-mint-stack",
+      "pitch-neon-lime",
+      "walnut-studio-cyan",
+      "noir-crimson-spec",
+      "paper-ink-orange",
+      "grunge-vintage-sand",
+      "studio-silver-noir",
+      "cobalt-course",
+      "terracotta-desk-grid"
+    ]
+  }
+}

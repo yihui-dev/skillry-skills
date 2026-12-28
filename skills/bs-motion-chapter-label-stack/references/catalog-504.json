@@ -1,0 +1,131 @@
+{
+  "version": "4.2.0",
+  "total": 1,
+  "counts": {
+    "cm": 1,
+    "needs_presenter": 0,
+    "broll_fit": {
+      "A": 1
+    }
+  },
+  "categories": {
+    "transition": "Transitions"
+  },
+  "items": [
+    {
+      "index": 264,
+      "slug": "bs-motion-chapter-label-stack",
+      "source_type": "cm",
+      "family": "CreatorMotion",
+      "name": "Chapter Label Stack",
+      "cat": "transition",
+      "layer": "full",
+      "desc": "A chapter pill, a big headline and a short subtitle stack in the center to open a new section.",
+      "default_style": "pitch-neon-lime",
+      "needs_presenter": false,
+      "merged_from": [
+        "bs-heading-chapter-card-dark",
+        "bs-heading-chapter-card-ghost",
+        "bs-heading-chapter-card-paper",
+        "bs-creatormotion-chapter-title-stamp"
+      ],
+      "origin_style": "paper-ink-orange",
+      "beats": [
+        "chapter-title"
+      ],
+      "render": "local",
+      "broll_fit": "A",
+      "fit_note": "Stack the section label, main point and supporting line in their original reading order. Preserve the final line break.",
+      "shape": {
+        "items": 0,
+        "nums": 1,
+        "textKeys": 2,
+        "imageSlots": [],
+        "duration": 6.8,
+        "longestText": 28,
+        "totalText": 57,
+        "needsSource": false,
+        "requires": [
+          "chapter",
+          "title",
+          "subtitle"
+        ],
+        "optionalCopy": [],
+        "uses": "none",
+        "requiredImages": [],
+        "optionalImages": [],
+        "limits": {},
+        "params": [],
+        "exact": false
+      },
+      "mode": "parametric",
+      "aspects": [
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4"
+      ],
+      "direction": {
+        "id": 264,
+        "terms": [
+          "chapter subtitle",
+          "section heading"
+        ],
+        "role": "type",
+        "frame": "type",
+        "background": "plain",
+        "alternate": "plain",
+        "portrait": "native",
+        "move": "The words act out two speeds. Fire the first half in and let it land crooked, then set the second half letter by letter into its outline without any bounce. A steel rule carries the line and fills the foot of the frame. The chapter plate overshoots along its edge and returns at the pace of the letters. The last letter pulls the whole line straight, and only then does the subtitle rise on the face of the rule.",
+        "sync": "Use the chapter mark for orientation. Let the headline land before the supporting line adds scope.",
+        "light": {
+          "wide": "s",
+          "tall": "s",
+          "cue": 0.6,
+          "span": 5.51,
+          "action": "subheading clears the chapter mark"
+        },
+        "settings": [
+          "grid",
+          "plain",
+          "draft",
+          "plain",
+          "draft",
+          "dots",
+          "rules",
+          "stage",
+          "plain",
+          "linen",
+          "plain",
+          "paper",
+          "print",
+          "metal",
+          "contour",
+          "grid"
+        ]
+      }
+    }
+  ],
+  "styles": {
+    "default": "pitch-neon-lime",
+    "light": "frosted-white",
+    "choices": [
+      "black-grid-white",
+      "pure-bw",
+      "dark-yellow-grid",
+      "frosted-white",
+      "craft-green-mat",
+      "ice-blue-lab",
+      "wallstreet-crimson-gold",
+      "sandbox-mint-stack",
+      "pitch-neon-lime",
+      "walnut-studio-cyan",
+      "noir-crimson-spec",
+      "paper-ink-orange",
+      "grunge-vintage-sand",
+      "studio-silver-noir",
+      "cobalt-course",
+      "terracotta-desk-grid"
+    ]
+  }
+}

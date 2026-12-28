@@ -1,0 +1,134 @@
+{
+  "version": "4.2.0",
+  "total": 1,
+  "counts": {
+    "new": 1,
+    "needs_presenter": 0,
+    "broll_fit": {
+      "A": 1
+    }
+  },
+  "categories": {
+    "ui": "Product UI"
+  },
+  "items": [
+    {
+      "index": 21,
+      "slug": "bs-motion-five-phone-coverflow-fan",
+      "source_type": "new",
+      "family": "Motion",
+      "name": "Five Phone Fan",
+      "cat": "ui",
+      "layer": "full",
+      "desc": "Five phones fan out from a hero screen, each ticking off its own job; shows parallel work.",
+      "default_style": "pitch-neon-lime",
+      "needs_presenter": false,
+      "merged_from": [],
+      "origin_style": "craft-green-mat",
+      "beats": [
+        "imagery",
+        "product-ui",
+        "contrast"
+      ],
+      "render": "local",
+      "broll_fit": "A",
+      "fit_note": "Five device views open from a central phone. Choose the leading view first and preserve all five screen identities.",
+      "shape": {
+        "items": 5,
+        "nums": 2,
+        "textKeys": 1,
+        "imageSlots": [],
+        "duration": 6.8,
+        "longestText": 29,
+        "totalText": 131,
+        "needsSource": false,
+        "requires": [
+          "headline1",
+          "headline2",
+          "centerTimer",
+          "phones"
+        ],
+        "optionalCopy": [],
+        "uses": "none",
+        "requiredImages": [],
+        "optionalImages": [],
+        "limits": {
+          "phones": [
+            1,
+            5
+          ]
+        },
+        "params": [],
+        "exact": false
+      },
+      "mode": "parametric",
+      "aspects": [
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4"
+      ],
+      "direction": {
+        "id": 21,
+        "terms": [
+          "five phones",
+          "device fan"
+        ],
+        "role": "object",
+        "frame": "object",
+        "background": "plain",
+        "alternate": "plain",
+        "portrait": "native",
+        "move": "Start close to one phone with a running clock. The hand moves back and four more phones flick open behind it like a fan, all turning around one far pivot and cropped by the lower edge. A light runs through them from left to right, every screen it reaches wakes and reports its job. The clock and the voice line never stop. The second half of the headline lands after the last report.",
+        "sync": "Let the center device establish the task. Introduce the other uses as their screens clear its edges.",
+        "light": {
+          "wide": "r",
+          "tall": "r",
+          "cue": 0.4,
+          "span": 5.51,
+          "action": "outside devices come to rest"
+        },
+        "settings": [
+          "grid",
+          "plain",
+          "draft",
+          "plain",
+          "draft",
+          "dots",
+          "rules",
+          "stage",
+          "plain",
+          "linen",
+          "plain",
+          "paper",
+          "print",
+          "metal",
+          "contour",
+          "grid"
+        ]
+      }
+    }
+  ],
+  "styles": {
+    "default": "pitch-neon-lime",
+    "light": "frosted-white",
+    "choices": [
+      "black-grid-white",
+      "pure-bw",
+      "dark-yellow-grid",
+      "frosted-white",
+      "craft-green-mat",
+      "ice-blue-lab",
+      "wallstreet-crimson-gold",
+      "sandbox-mint-stack",
+      "pitch-neon-lime",
+      "walnut-studio-cyan",
+      "noir-crimson-spec",
+      "paper-ink-orange",
+      "grunge-vintage-sand",
+      "studio-silver-noir",
+      "cobalt-course",
+      "terracotta-desk-grid"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "version": "4.2.0",
+  "total": 1,
+  "counts": {
+    "new": 1,
+    "needs_presenter": 1,
+    "broll_fit": {
+      "A": 1
+    }
+  },
+  "categories": {
+    "overlay": "Talking-head animations"
+  },
+  "items": [
+    {
+      "index": 64,
+      "slug": "bs-motion-numbered-logo-leaderboard-card",
+      "source_type": "new",
+      "family": "Motion",
+      "name": "Top Five Logo Leaderboard",
+      "cat": "overlay",
+      "layer": "split",
+      "desc": "Presenter beside a ranked top-five list with logo marks and value bars; the leader gets highlighted.",
+      "default_style": "pitch-neon-lime",
+      "needs_presenter": true,
+      "merged_from": [],
+      "origin_style": "sandbox-mint-stack",
+      "beats": [
+        "chart",
+        "number"
+      ],
+      "render": "local",
+      "broll_fit": "A",
+      "fit_note": "Rank five entries in compatible units. Keep each logo with its entry and preserve the original display precision.",
+      "shape": {
+        "items": 5,
+        "nums": 11,
+        "textKeys": 1,
+        "imageSlots": [],
+        "duration": 6.8,
+        "longestText": 19,
+        "totalText": 110,
+        "needsSource": false,
+        "requires": [
+          "title",
+          "items"
+        ],
+        "optionalCopy": [],
+        "uses": "presenter",
+        "requiredImages": [],
+        "optionalImages": [],
+        "limits": {},
+        "params": [],
+        "exact": false
+      },
+      "mode": "parametric",
+      "aspects": [
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4"
+      ],
+      "direction": {
+        "id": 64,
+        "terms": [
+          "top five",
+          "top 5"
+        ],
+        "role": "readout",
+        "frame": "rail",
+        "background": "plain",
+        "alternate": "plain",
+        "portrait": "native",
+        "move": "Count down from last place. Every new lane takes the top slot and drives the older ones down one step. Draw all bars from the frame edge on one scale, normalised for thousand, million, billion and trillion. Only the leader gets the accent, and its bar has to hit the speaker's picture and push it aside. Keep the supplied order, logos and amounts.",
+        "sync": "Keep units comparable across the ranking. Read the leading entry only after its bar and value agree.",
+        "light": {
+          "wide": "n",
+          "tall": "n",
+          "cue": 0.62,
+          "span": 5.51,
+          "action": "winner holds while labels settle"
+        },
+        "settings": [
+          "grid",
+          "plain",
+          "grid",
+          "plain",
+          "grid",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "plain",
+          "grid"
+        ]
+      }
+    }
+  ],
+  "styles": {
+    "default": "pitch-neon-lime",
+    "light": "frosted-white",
+    "choices": [
+      "black-grid-white",
+      "pure-bw",
+      "dark-yellow-grid",
+      "frosted-white",
+      "craft-green-mat",
+      "ice-blue-lab",
+      "wallstreet-crimson-gold",
+      "sandbox-mint-stack",
+      "pitch-neon-lime",
+      "walnut-studio-cyan",
+      "noir-crimson-spec",
+      "paper-ink-orange",
+      "grunge-vintage-sand",
+      "studio-silver-noir",
+      "cobalt-course",
+      "terracotta-desk-grid"
+    ]
+  }
+}

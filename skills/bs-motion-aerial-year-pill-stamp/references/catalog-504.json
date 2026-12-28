@@ -1,0 +1,130 @@
+{
+  "version": "4.2.0",
+  "total": 1,
+  "counts": {
+    "new": 1,
+    "needs_presenter": 0,
+    "broll_fit": {
+      "A": 1
+    }
+  },
+  "categories": {
+    "transition": "Transitions"
+  },
+  "items": [
+    {
+      "index": 160,
+      "slug": "bs-motion-aerial-year-pill-stamp",
+      "source_type": "new",
+      "family": "Motion",
+      "name": "Year Pill Era Ruler",
+      "cat": "transition",
+      "layer": "overlay",
+      "desc": "A black pill counts up to a year over full-frame footage, with an era ruler, for documentary time stamps.",
+      "default_style": "pitch-neon-lime",
+      "needs_presenter": false,
+      "merged_from": [],
+      "origin_style": "walnut-studio-cyan",
+      "beats": [
+        "timeline"
+      ],
+      "render": "local",
+      "broll_fit": "A",
+      "fit_note": "Travel between two specified years. Keep tick labels and the moving year synchronized even when the sequence runs backwards.",
+      "shape": {
+        "items": 0,
+        "nums": 5,
+        "textKeys": 3,
+        "imageSlots": [],
+        "duration": 6,
+        "longestText": 20,
+        "totalText": 51,
+        "needsSource": false,
+        "requires": [
+          "startYear",
+          "targetYear",
+          "coordTag",
+          "archiveTag",
+          "spanStart",
+          "spanEnd",
+          "caption"
+        ],
+        "optionalCopy": [],
+        "uses": "take",
+        "requiredImages": [],
+        "optionalImages": [],
+        "limits": {},
+        "params": [],
+        "exact": false
+      },
+      "mode": "parametric",
+      "aspects": [
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4"
+      ],
+      "direction": {
+        "id": 160,
+        "terms": [
+          "year by year",
+          "over the years"
+        ],
+        "role": "sequence",
+        "frame": "rail",
+        "background": "plain",
+        "alternate": "plain",
+        "portrait": "native",
+        "move": "Set the year across the whole sky and roll it with one value that also drives the ruler. Brake both hard under the fixed mark, then draw the ruler back until the full era is in frame. The caption stays quiet: no strike, only a slow arrival.",
+        "sync": "Match every displayed year to its tick. Pause on the target date even when moving backward in time.",
+        "light": {
+          "wide": "e",
+          "tall": "e",
+          "cue": 0.58,
+          "span": 4.86,
+          "action": "target year reaches the notch"
+        },
+        "settings": [
+          "grid",
+          "plain",
+          "draft",
+          "plain",
+          "draft",
+          "dots",
+          "rules",
+          "stage",
+          "plain",
+          "linen",
+          "plain",
+          "paper",
+          "print",
+          "metal",
+          "contour",
+          "grid"
+        ]
+      }
+    }
+  ],
+  "styles": {
+    "default": "pitch-neon-lime",
+    "light": "frosted-white",
+    "choices": [
+      "black-grid-white",
+      "pure-bw",
+      "dark-yellow-grid",
+      "frosted-white",
+      "craft-green-mat",
+      "ice-blue-lab",
+      "wallstreet-crimson-gold",
+      "sandbox-mint-stack",
+      "pitch-neon-lime",
+      "walnut-studio-cyan",
+      "noir-crimson-spec",
+      "paper-ink-orange",
+      "grunge-vintage-sand",
+      "studio-silver-noir",
+      "cobalt-course",
+      "terracotta-desk-grid"
+    ]
+  }
+}

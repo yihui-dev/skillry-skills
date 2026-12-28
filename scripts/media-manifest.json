@@ -1,494 +1,188 @@
 {
-  "version": "1.0.0",
-  "count": 87,
-  "animatedWebpCount": 56,
+  "version": "2.0.0",
+  "count": 53,
+  "animatedWebpCount": 22,
   "staticImageCount": 31,
   "items": [
     {
-      "slug": "bs-creatormotion-type-title-takeover",
-      "group": "creatormotion",
-      "enTitle": "Title Scene Takeover",
-      "zhTitle": "人物后大字接全屏宣言",
+      "slug": "bs-motion-angled-speaker-lower-third",
+      "group": "motion",
+      "enTitle": "Angled Nameplate Lower Third",
+      "zhTitle": "斜切撞色人物身份铭牌字幕条",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-type-title-takeover/preview.1109efc91883.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-type-title-takeover/preview.1109efc91883.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-angled-speaker-lower-third/preview.75e72b24299c.webp",
+      "r2Key": "skillry-skills/bs-motion-angled-speaker-lower-third/preview.75e72b24299c.webp"
     },
     {
-      "slug": "bs-creatormotion-cards-action-checklist",
-      "group": "creatormotion",
-      "enTitle": "Synchronized Action Checklist",
-      "zhTitle": "录屏操作同步勾选",
+      "slug": "bs-motion-aroll-grid-dock-dual-bars",
+      "group": "motion",
+      "enTitle": "Presenter Grid Dock Bars",
+      "zhTitle": "真人下方暗色网格坞双横条对比",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-cards-action-checklist/preview.04a4f4974aff.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-cards-action-checklist/preview.04a4f4974aff.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-aroll-grid-dock-dual-bars/preview.88644128ae03.webp",
+      "r2Key": "skillry-skills/bs-motion-aroll-grid-dock-dual-bars/preview.88644128ae03.webp"
     },
     {
-      "slug": "bs-creatormotion-type-keyword-caption",
-      "group": "creatormotion",
-      "enTitle": "Keyword Caption Build",
-      "zhTitle": "口播关键词双色字幕",
+      "slug": "bs-motion-numbered-logo-leaderboard-card",
+      "group": "motion",
+      "enTitle": "Top Five Logo Leaderboard",
+      "zhTitle": "带品牌Logo的Top5企业排名清单卡",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-type-keyword-caption/preview.f12411274189.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-type-keyword-caption/preview.f12411274189.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-numbered-logo-leaderboard-card/preview.6e1531a69844.webp",
+      "r2Key": "skillry-skills/bs-motion-numbered-logo-leaderboard-card/preview.6e1531a69844.webp"
     },
     {
-      "slug": "bs-creatormotion-type-topic-cloud",
-      "group": "creatormotion",
-      "enTitle": "Topic Cloud Behind Presenter",
-      "zhTitle": "人物后主题大字与术语云",
+      "slug": "bs-motion-lower-third-glass-trio-cards",
+      "group": "motion",
+      "enTitle": "Glass Lower Third Trio",
+      "zhTitle": "真人前景下三分位三联毛玻璃卡",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-type-topic-cloud/preview.8265e6e0b199.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-type-topic-cloud/preview.8265e6e0b199.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-lower-third-glass-trio-cards/preview.da0fb21214e1.webp",
+      "r2Key": "skillry-skills/bs-motion-lower-third-glass-trio-cards/preview.da0fb21214e1.webp"
     },
     {
-      "slug": "bs-creatormotion-split-phone-callouts",
-      "group": "creatormotion",
-      "enTitle": "Phone Feature Callouts",
-      "zhTitle": "手机功能标签强调",
+      "slug": "bs-motion-numbered-step-pill-callout",
+      "group": "motion",
+      "enTitle": "Numbered Step Pill",
+      "zhTitle": "左下角编号步骤胶囊条",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-split-phone-callouts/preview.15ef4cc2ee73.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-split-phone-callouts/preview.15ef4cc2ee73.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-numbered-step-pill-callout/preview.c57a271758a3.webp",
+      "r2Key": "skillry-skills/bs-motion-numbered-step-pill-callout/preview.c57a271758a3.webp"
     },
     {
-      "slug": "bs-creatormotion-spotlight-region-callout",
-      "group": "creatormotion",
-      "enTitle": "Region Callout",
-      "zhTitle": "局部框选与连线注释",
+      "slug": "bs-motion-type-wall-checklist",
+      "group": "motion",
+      "enTitle": "Checklist on the Wall",
+      "zhTitle": "实景墙面逐行清单",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-spotlight-region-callout/preview.3125ec11c5d3.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-spotlight-region-callout/preview.3125ec11c5d3.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-type-wall-checklist/preview.f3ab31f7d9cb.webp",
+      "r2Key": "skillry-skills/bs-motion-type-wall-checklist/preview.f3ab31f7d9cb.webp"
     },
     {
-      "slug": "bs-creatormotion-split-chart-swap",
-      "group": "creatormotion",
-      "enTitle": "Chart Presenter Swap",
-      "zhTitle": "图表与人物左右换位",
+      "slug": "bs-motion-type-behind-subject",
+      "group": "motion",
+      "enTitle": "Title Behind Subject",
+      "zhTitle": "人物遮挡发光大字",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-split-chart-swap/preview.c72ef16eb546.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-split-chart-swap/preview.c72ef16eb546.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-type-behind-subject/preview.f3a8e8b85145.webp",
+      "r2Key": "skillry-skills/bs-motion-type-behind-subject/preview.f3a8e8b85145.webp"
     },
     {
-      "slug": "bs-creatormotion-cards-chat-stack",
-      "group": "creatormotion",
-      "enTitle": "Chat Message Stack",
-      "zhTitle": "聊天气泡逐条叠入",
+      "slug": "bs-heading-smash-title",
+      "group": "motion",
+      "enTitle": "Smash Title",
+      "zhTitle": "重击回声大标题全屏接管",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-cards-chat-stack/preview.5bf730e23c9d.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-cards-chat-stack/preview.5bf730e23c9d.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-heading-smash-title/preview.87899e5ba2ac.webp",
+      "r2Key": "skillry-skills/bs-heading-smash-title/preview.87899e5ba2ac.webp"
     },
     {
-      "slug": "bs-creatormotion-type-question-bubble",
-      "group": "creatormotion",
-      "enTitle": "Question Bubble Pause",
-      "zhTitle": "问句气泡与思考停顿",
+      "slug": "bs-motion-clean-kpi-quad-strip",
+      "group": "motion",
+      "enTitle": "KPI Quad Strip",
+      "zhTitle": "极简白底四联核心指标横条",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-type-question-bubble/preview.3555e2199f6d.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-type-question-bubble/preview.3555e2199f6d.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-clean-kpi-quad-strip/preview.3e5400d9fdf0.webp",
+      "r2Key": "skillry-skills/bs-motion-clean-kpi-quad-strip/preview.3e5400d9fdf0.webp"
     },
     {
-      "slug": "bs-creatormotion-comparison-paired-swap",
-      "group": "creatormotion",
-      "enTitle": "Paired Result Swap",
-      "zhTitle": "修改前后成对替换",
+      "slug": "bs-motion-five-phone-coverflow-fan",
+      "group": "motion",
+      "enTitle": "Five Phone Fan",
+      "zhTitle": "五机对称扇形叠排并发展示",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-comparison-paired-swap/preview.aaee43f8dccd.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-comparison-paired-swap/preview.aaee43f8dccd.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-five-phone-coverflow-fan/preview.38f2a9aa9cee.webp",
+      "r2Key": "skillry-skills/bs-motion-five-phone-coverflow-fan/preview.38f2a9aa9cee.webp"
     },
     {
-      "slug": "bs-creatormotion-type-copy-correction",
-      "group": "creatormotion",
-      "enTitle": "Copy Card Correction",
-      "zhTitle": "划错文案并替换正确表达",
+      "slug": "bs-motion-stacked-column-share-shift",
+      "group": "motion",
+      "enTitle": "Share Shift Stacked Columns",
+      "zhTitle": "百分比堆叠柱状份额变迁图",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-type-copy-correction/preview.1b2f87637d98.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-type-copy-correction/preview.1b2f87637d98.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-stacked-column-share-shift/preview.436d3eccae55.webp",
+      "r2Key": "skillry-skills/bs-motion-stacked-column-share-shift/preview.436d3eccae55.webp"
     },
     {
-      "slug": "bs-creatormotion-diagram-decompose-scan",
-      "group": "creatormotion",
-      "enTitle": "Decompose and Scan",
-      "zhTitle": "问题拆分与逐项巡检",
+      "slug": "bs-motion-two-column-comment-montage",
+      "group": "motion",
+      "enTitle": "Two-Column Comment Wall",
+      "zhTitle": "双列密集读者评论墙铺满展示",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-diagram-decompose-scan/preview.c2463f436899.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-diagram-decompose-scan/preview.c2463f436899.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-two-column-comment-montage/preview.28483f01c559.webp",
+      "r2Key": "skillry-skills/bs-motion-two-column-comment-montage/preview.28483f01c559.webp"
     },
     {
-      "slug": "bs-creatormotion-spotlight-metric-to-detail",
-      "group": "creatormotion",
-      "enTitle": "Metric to Interface Detail",
-      "zhTitle": "总体指标叠加后推进证据细节",
+      "slug": "bs-motion-aerial-year-pill-stamp",
+      "group": "motion",
+      "enTitle": "Year Pill Era Ruler",
+      "zhTitle": "实景纪年黑底胶囊时间戳",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-spotlight-metric-to-detail/preview.eb865308e9b5.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-spotlight-metric-to-detail/preview.eb865308e9b5.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-aerial-year-pill-stamp/preview.22d496cbcde5.webp",
+      "r2Key": "skillry-skills/bs-motion-aerial-year-pill-stamp/preview.22d496cbcde5.webp"
     },
     {
-      "slug": "bs-creatormotion-pip-chat-response",
-      "group": "creatormotion",
-      "enTitle": "Chat Response Presenter",
-      "zhTitle": "聊天响应与圆形讲解窗",
+      "slug": "bs-motion-cards-folder-grid",
+      "group": "motion",
+      "enTitle": "Folder Grid Filing",
+      "zhTitle": "散乱文件/素材飞入文件夹归档",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-pip-chat-response/preview.6954d23d606c.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-pip-chat-response/preview.6954d23d606c.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-cards-folder-grid/preview.6324e2966a2e.webp",
+      "r2Key": "skillry-skills/bs-motion-cards-folder-grid/preview.6324e2966a2e.webp"
     },
     {
-      "slug": "bs-creatormotion-chapter-title-stamp",
-      "group": "creatormotion",
-      "enTitle": "Chapter Title Stamp",
-      "zhTitle": "倾斜标题落定",
+      "slug": "bs-motion-chapter-label-stack",
+      "group": "motion",
+      "enTitle": "Chapter Label Stack",
+      "zhTitle": "编号标题分层章节卡",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-chapter-title-stamp/preview.d1e3f7ba70c5.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-chapter-title-stamp/preview.d1e3f7ba70c5.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-chapter-label-stack/preview.254f0d061e41.webp",
+      "r2Key": "skillry-skills/bs-motion-chapter-label-stack/preview.254f0d061e41.webp"
     },
     {
-      "slug": "bs-creatormotion-diagram-timeline-nodes",
-      "group": "creatormotion",
-      "enTitle": "Timeline Node Reveal",
-      "zhTitle": "横向时间节点依次显现",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-diagram-timeline-nodes/preview.e3bd296bb72a.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-diagram-timeline-nodes/preview.e3bd296bb72a.webp"
-    },
-    {
-      "slug": "bs-creatormotion-cards-card-counter",
-      "group": "creatormotion",
-      "enTitle": "Accumulating Cards and Counter",
-      "zhTitle": "卡片累积联动计数",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-cards-card-counter/preview.1832be50eb77.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-cards-card-counter/preview.1832be50eb77.webp"
-    },
-    {
-      "slug": "bs-creatormotion-collage-evidence-summary",
-      "group": "creatormotion",
-      "enTitle": "Evidence Wall Summary",
-      "zhTitle": "资料证据墙与总结标签",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-collage-evidence-summary/preview.ee13aa0fd41a.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-collage-evidence-summary/preview.ee13aa0fd41a.webp"
-    },
-    {
-      "slug": "bs-creatormotion-chapter-character-reveal",
-      "group": "creatormotion",
-      "enTitle": "Chapter Character Reveal",
-      "zhTitle": "章节逐字显现",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-chapter-character-reveal/preview.be24e3b61754.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-chapter-character-reveal/preview.be24e3b61754.webp"
-    },
-    {
-      "slug": "bs-creatormotion-transition-polygon-wipe",
-      "group": "creatormotion",
-      "enTitle": "Polygon Scene Wipe",
-      "zhTitle": "多边形遮罩过场",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-transition-polygon-wipe/preview.0ea3faed422f.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-transition-polygon-wipe/preview.0ea3faed422f.webp"
-    },
-    {
-      "slug": "bs-creatormotion-comparison-calculation-roi",
-      "group": "creatormotion",
+      "slug": "bs-motion-comparison-calculation-roi",
+      "group": "motion",
       "enTitle": "Calculation to Return",
       "zhTitle": "算式结果展开为回报对比",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-comparison-calculation-roi/preview.63640c211503.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-comparison-calculation-roi/preview.63640c211503.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-comparison-calculation-roi/preview.271f96fa5b60.webp",
+      "r2Key": "skillry-skills/bs-motion-comparison-calculation-roi/preview.271f96fa5b60.webp"
     },
     {
-      "slug": "bs-creatormotion-comparison-line-trend",
-      "group": "creatormotion",
-      "enTitle": "Line and Trend Draw",
-      "zhTitle": "折线节点与趋势线逐点绘制",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-comparison-line-trend/preview.b530c1e11572.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-comparison-line-trend/preview.b530c1e11572.webp"
-    },
-    {
-      "slug": "bs-creatormotion-comparison-feature-matrix",
-      "group": "creatormotion",
+      "slug": "bs-motion-comparison-feature-matrix",
+      "group": "motion",
       "enTitle": "Feature Matrix Reveal",
       "zhTitle": "双方案维度表逐行补齐",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-comparison-feature-matrix/preview.ed6cc2b23620.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-comparison-feature-matrix/preview.ed6cc2b23620.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-comparison-feature-matrix/preview.4df9df4a4ef1.webp",
+      "r2Key": "skillry-skills/bs-motion-comparison-feature-matrix/preview.4df9df4a4ef1.webp"
     },
     {
-      "slug": "bs-creatormotion-diagram-cycle-build",
-      "group": "creatormotion",
-      "enTitle": "Cycle Build and Close",
-      "zhTitle": "环形节点逐步搭建闭合",
+      "slug": "bs-motion-diagram-branch-reveal",
+      "group": "motion",
+      "enTitle": "Branch by Branch",
+      "zhTitle": "逐路展开层级树",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-creatormotion-diagram-cycle-build/preview.8ddcb8a3a1b3.webp",
-      "r2Key": "skillry-skills/bs-creatormotion-diagram-cycle-build/preview.8ddcb8a3a1b3.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-diagram-branch-reveal/preview.266fdea30049.webp",
+      "r2Key": "skillry-skills/bs-motion-diagram-branch-reveal/preview.266fdea30049.webp"
     },
     {
-      "slug": "bs-launchmotion-prompt-find-crumbles-ink",
-      "group": "launchmotion",
-      "enTitle": "Ink Dust Crumble",
-      "zhTitle": "化为墨尘",
+      "slug": "bs-motion-type-copy-correction",
+      "group": "motion",
+      "enTitle": "Copy Card Correction",
+      "zhTitle": "错误文案划掉替换为正确表达",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-prompt-find-crumbles-ink/preview.b61a052d9d85.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-prompt-find-crumbles-ink/preview.b61a052d9d85.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-type-copy-correction/preview.3b67b787a615.webp",
+      "r2Key": "skillry-skills/bs-motion-type-copy-correction/preview.3b67b787a615.webp"
     },
     {
-      "slug": "bs-launchmotion-data-copper-device-orbits",
-      "group": "launchmotion",
-      "enTitle": "Portfolio Ring",
-      "zhTitle": "资产光环",
+      "slug": "bs-motion-cta-hardware-key-pro",
+      "group": "motion",
+      "enTitle": "Living Wordmark",
+      "zhTitle": "动态字标",
       "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-data-copper-device-orbits/preview.e98600b35f89.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-data-copper-device-orbits/preview.e98600b35f89.webp"
-    },
-    {
-      "slug": "bs-launchmotion-reveal-laptop-phone-terminal",
-      "group": "launchmotion",
-      "enTitle": "Every Device",
-      "zhTitle": "多端同步",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-reveal-laptop-phone-terminal/preview.7ebaade83390.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-reveal-laptop-phone-terminal/preview.7ebaade83390.webp"
-    },
-    {
-      "slug": "bs-launchmotion-cta-brush-wipe-sunset",
-      "group": "launchmotion",
-      "enTitle": "Brush Wipe Finale",
-      "zhTitle": "笔刷收尾",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-cta-brush-wipe-sunset/preview.065d295117e1.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-cta-brush-wipe-sunset/preview.065d295117e1.webp"
-    },
-    {
-      "slug": "bs-launchmotion-flow-galaxy-collapses-black",
-      "group": "launchmotion",
-      "enTitle": "Rocket Liftoff",
-      "zhTitle": "火箭升空",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-flow-galaxy-collapses-black/preview.1a6c9459d71d.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-flow-galaxy-collapses-black/preview.1a6c9459d71d.webp"
-    },
-    {
-      "slug": "bs-launchmotion-type-demonstrate-parameter-system",
-      "group": "launchmotion",
-      "enTitle": "Dot Grid Moods",
-      "zhTitle": "点阵情绪",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-type-demonstrate-parameter-system/preview.c55b110d6ada.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-type-demonstrate-parameter-system/preview.c55b110d6ada.webp"
-    },
-    {
-      "slug": "bs-launchmotion-grid-angle-moodboards-hard",
-      "group": "launchmotion",
-      "enTitle": "Moodboard Snap",
-      "zhTitle": "情绪板拼合",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-grid-angle-moodboards-hard/preview.cae238f02aa8.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-grid-angle-moodboards-hard/preview.cae238f02aa8.webp"
-    },
-    {
-      "slug": "bs-launchmotion-ui-agent-shortlists-influencers",
-      "group": "launchmotion",
-      "enTitle": "Creator Outreach",
-      "zhTitle": "达人邀约",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-ui-agent-shortlists-influencers/preview.9c455f26420d.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-ui-agent-shortlists-influencers/preview.9c455f26420d.webp"
-    },
-    {
-      "slug": "bs-launchmotion-grid-social-proof-wall",
-      "group": "launchmotion",
-      "enTitle": "Social Proof Wall",
-      "zhTitle": "社媒口碑墙",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-grid-social-proof-wall/preview.d58607b88587.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-grid-social-proof-wall/preview.d58607b88587.webp"
-    },
-    {
-      "slug": "bs-launchmotion-ui-tilted-wall-lifestyle",
-      "group": "launchmotion",
-      "enTitle": "Tilted Photo Wall",
-      "zhTitle": "倾斜照片墙",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-ui-tilted-wall-lifestyle/preview.991c1cee062b.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-ui-tilted-wall-lifestyle/preview.991c1cee062b.webp"
-    },
-    {
-      "slug": "bs-launchmotion-cta-camera-pulls-back",
-      "group": "launchmotion",
-      "enTitle": "Gallery Pull-back",
-      "zhTitle": "画廊拉远",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-cta-camera-pulls-back/preview.02f92fa3464d.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-cta-camera-pulls-back/preview.02f92fa3464d.webp"
-    },
-    {
-      "slug": "bs-launchmotion-ui-warp-tunnel-verbs",
-      "group": "launchmotion",
-      "enTitle": "Warp Tunnel",
-      "zhTitle": "曲速隧道",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-ui-warp-tunnel-verbs/preview.2ea015fef1d7.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-ui-warp-tunnel-verbs/preview.2ea015fef1d7.webp"
-    },
-    {
-      "slug": "bs-launchmotion-cta-closing-offer-agent",
-      "group": "launchmotion",
-      "enTitle": "Agent Sign-off",
-      "zhTitle": "智能体收工",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-cta-closing-offer-agent/preview.f55cbf9ca397.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-cta-closing-offer-agent/preview.f55cbf9ca397.webp"
-    },
-    {
-      "slug": "bs-launchmotion-cta-approach-call-action",
-      "group": "launchmotion",
-      "enTitle": "CTA Click",
-      "zhTitle": "点击按钮",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-cta-approach-call-action/preview.1196f8c21dfb.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-cta-approach-call-action/preview.1196f8c21dfb.webp"
-    },
-    {
-      "slug": "bs-launchmotion-data-corner-radius-drag",
-      "group": "launchmotion",
-      "enTitle": "Corner Radius Drag",
-      "zhTitle": "圆角拖拽",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-data-corner-radius-drag/preview.8b060e12855c.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-data-corner-radius-drag/preview.8b060e12855c.webp"
-    },
-    {
-      "slug": "bs-launchmotion-flow-files-organize-themselves",
-      "group": "launchmotion",
-      "enTitle": "Photo Folders",
-      "zhTitle": "照片归档",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-flow-files-organize-themselves/preview.82c1a6f5ae34.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-flow-files-organize-themselves/preview.82c1a6f5ae34.webp"
-    },
-    {
-      "slug": "bs-launchmotion-cta-finish-prompt-hand",
-      "group": "launchmotion",
-      "enTitle": "Prompt to Button",
-      "zhTitle": "提示变按钮",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-cta-finish-prompt-hand/preview.bfc0dfb46785.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-cta-finish-prompt-hand/preview.bfc0dfb46785.webp"
-    },
-    {
-      "slug": "bs-launchmotion-ui-you-keep-control",
-      "group": "launchmotion",
-      "enTitle": "Autopilot Switch",
-      "zhTitle": "自动驾驶开关",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-ui-you-keep-control/preview.8f8a64e66c75.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-ui-you-keep-control/preview.8f8a64e66c75.webp"
-    },
-    {
-      "slug": "bs-launchmotion-data-content-sources-dragged",
-      "group": "launchmotion",
-      "enTitle": "Wired Sources",
-      "zhTitle": "数据源接线",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-data-content-sources-dragged/preview.2f9ba8809e7c.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-data-content-sources-dragged/preview.2f9ba8809e7c.webp"
-    },
-    {
-      "slug": "bs-launchmotion-grid-pan-settles-embroidered",
-      "group": "launchmotion",
-      "enTitle": "Gallery Style Pan",
-      "zhTitle": "画廊风格巡游",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-grid-pan-settles-embroidered/preview.0b9f7ad48a9f.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-grid-pan-settles-embroidered/preview.0b9f7ad48a9f.webp"
-    },
-    {
-      "slug": "bs-launchmotion-data-channel-badges-orbit",
-      "group": "launchmotion",
-      "enTitle": "Model Badge Bloom",
-      "zhTitle": "模型徽章绽放",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-data-channel-badges-orbit/preview.97b8c8b652a3.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-data-channel-badges-orbit/preview.97b8c8b652a3.webp"
-    },
-    {
-      "slug": "bs-launchmotion-ui-research-evidence-recreated",
-      "group": "launchmotion",
-      "enTitle": "Ad Remake",
-      "zhTitle": "爆款广告重做",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-ui-research-evidence-recreated/preview.df0437a9fb4c.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-ui-research-evidence-recreated/preview.df0437a9fb4c.webp"
-    },
-    {
-      "slug": "bs-launchmotion-ui-blueprint-flash-authored",
-      "group": "launchmotion",
-      "enTitle": "Dot to Design",
-      "zhTitle": "一点成设计",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-ui-blueprint-flash-authored/preview.2be78b9313f0.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-ui-blueprint-flash-authored/preview.2be78b9313f0.webp"
-    },
-    {
-      "slug": "bs-launchmotion-flow-presenter-slashes-out",
-      "group": "launchmotion",
-      "enTitle": "Presenter Shift",
-      "zhTitle": "主讲人宣言",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-flow-presenter-slashes-out/preview.f1cf50ec9d70.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-flow-presenter-slashes-out/preview.f1cf50ec9d70.webp"
-    },
-    {
-      "slug": "bs-launchmotion-grid-what-will-you",
-      "group": "launchmotion",
-      "enTitle": "Hard-Cut Montage",
-      "zhTitle": "硬切蒙太奇",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-grid-what-will-you/preview.70aad512b483.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-grid-what-will-you/preview.70aad512b483.webp"
-    },
-    {
-      "slug": "bs-launchmotion-reveal-headline-generated-image",
-      "group": "launchmotion",
-      "enTitle": "Typed Scene",
-      "zhTitle": "文字变场景",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-reveal-headline-generated-image/preview.39903e40b384.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-reveal-headline-generated-image/preview.39903e40b384.webp"
-    },
-    {
-      "slug": "bs-launchmotion-prompt-waiting-guessing-forgetting",
-      "group": "launchmotion",
-      "enTitle": "Pain Words Crossed",
-      "zhTitle": "痛点划掉",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-prompt-waiting-guessing-forgetting/preview.5d5d7116b916.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-prompt-waiting-guessing-forgetting/preview.5d5d7116b916.webp"
-    },
-    {
-      "slug": "bs-launchmotion-reveal-sketch-pod-snaps",
-      "group": "launchmotion",
-      "enTitle": "Sketch to Scene",
-      "zhTitle": "草图成场景",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-reveal-sketch-pod-snaps/preview.f9c9b5d2f510.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-reveal-sketch-pod-snaps/preview.f9c9b5d2f510.webp"
-    },
-    {
-      "slug": "bs-launchmotion-type-opening-identity-handoff",
-      "group": "launchmotion",
-      "enTitle": "Name Roll",
-      "zhTitle": "名称滚动",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-type-opening-identity-handoff/preview.c24212a5769f.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-type-opening-identity-handoff/preview.c24212a5769f.webp"
-    },
-    {
-      "slug": "bs-launchmotion-prompt-whip-submit-smear",
-      "group": "launchmotion",
-      "enTitle": "Prompt Whip-Pan",
-      "zhTitle": "提示词甩镜",
-      "mediaType": "animated-webp",
-      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-launchmotion-prompt-whip-submit-smear/preview.1478c95e7fca.webp",
-      "r2Key": "skillry-skills/bs-launchmotion-prompt-whip-submit-smear/preview.1478c95e7fca.webp"
+      "previewImageUrl": "https://media.skillry.dev/skillry-skills/bs-motion-cta-hardware-key-pro/preview.4ce54cf3d428.webp",
+      "r2Key": "skillry-skills/bs-motion-cta-hardware-key-pro/preview.4ce54cf3d428.webp"
     },
     {
       "slug": "bs-paper-cutout-story-video",

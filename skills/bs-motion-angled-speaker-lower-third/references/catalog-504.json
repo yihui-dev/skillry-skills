@@ -1,0 +1,127 @@
+{
+  "version": "4.2.0",
+  "total": 1,
+  "counts": {
+    "new": 1,
+    "needs_presenter": 1,
+    "broll_fit": {
+      "A": 1
+    }
+  },
+  "categories": {
+    "overlay": "Talking-head animations"
+  },
+  "items": [
+    {
+      "index": 154,
+      "slug": "bs-motion-angled-speaker-lower-third",
+      "source_type": "new",
+      "family": "Motion",
+      "name": "Angled Nameplate Lower Third",
+      "cat": "overlay",
+      "layer": "overlay",
+      "desc": "A slanted two-tone nameplate cuts in over the presenter to introduce a speaker's name and role.",
+      "default_style": "pitch-neon-lime",
+      "needs_presenter": true,
+      "merged_from": [],
+      "origin_style": "walnut-studio-cyan",
+      "beats": [
+        "presenter"
+      ],
+      "render": "local",
+      "broll_fit": "A",
+      "fit_note": "Identify the speaker with the exact name and role. Fit the nameplate beside the face without changing the spelling.",
+      "shape": {
+        "items": 0,
+        "nums": 0,
+        "textKeys": 4,
+        "imageSlots": [],
+        "duration": 6.2,
+        "longestText": 19,
+        "totalText": 50,
+        "needsSource": false,
+        "requires": [
+          "orgTitle",
+          "speakerName",
+          "roleSub",
+          "locationTag"
+        ],
+        "optionalCopy": [],
+        "uses": "presenter",
+        "requiredImages": [],
+        "optionalImages": [],
+        "limits": {},
+        "params": [],
+        "exact": false
+      },
+      "mode": "parametric",
+      "aspects": [
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4"
+      ],
+      "direction": {
+        "id": 154,
+        "terms": [
+          "speaker name",
+          "lower third"
+        ],
+        "role": "sequence",
+        "frame": "rail",
+        "background": "grid",
+        "alternate": "grid",
+        "portrait": "native",
+        "move": "Hold on the speaker alone for the first half second. A rail runs ahead of the plates, the color plate leads and the name plate overtakes it, leaving a narrow cap. Once the name has been read, fold the plate to a small strip on the safe line and let the take lean in, so the face owns the last third of the shot.",
+        "sync": "Bring the name in along the portrait’s cut edge. Allow the viewer to match the identity to the face.",
+        "light": {
+          "wide": "d",
+          "tall": "d",
+          "cue": 0.5,
+          "span": 5.02,
+          "action": "new portrait crosses the cut"
+        },
+        "settings": [
+          "grid",
+          "plain",
+          "grid",
+          "grid",
+          "grid",
+          "grid",
+          "plain",
+          "grid",
+          "grid",
+          "plain",
+          "grid",
+          "plain",
+          "grid",
+          "grid",
+          "grid",
+          "grid"
+        ]
+      }
+    }
+  ],
+  "styles": {
+    "default": "pitch-neon-lime",
+    "light": "frosted-white",
+    "choices": [
+      "black-grid-white",
+      "pure-bw",
+      "dark-yellow-grid",
+      "frosted-white",
+      "craft-green-mat",
+      "ice-blue-lab",
+      "wallstreet-crimson-gold",
+      "sandbox-mint-stack",
+      "pitch-neon-lime",
+      "walnut-studio-cyan",
+      "noir-crimson-spec",
+      "paper-ink-orange",
+      "grunge-vintage-sand",
+      "studio-silver-noir",
+      "cobalt-course",
+      "terracotta-desk-grid"
+    ]
+  }
+}

@@ -1,493 +1,187 @@
 {
-  "version": "1.0.0",
-  "count": 87,
+  "version": "2.0.0",
+  "count": 53,
   "website": "https://skillry.dev",
   "skills": [
     {
-      "slug": "bs-creatormotion-type-title-takeover",
-      "name": "CreatorMotion · Title Scene Takeover",
-      "group": "creatormotion",
+      "slug": "bs-motion-angled-speaker-lower-third",
+      "name": "Skillry Motion · Angled Nameplate Lower Third",
+      "group": "motion",
+      "category": "Talking-Head & Overlays",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-angled-speaker-lower-third",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-angled-speaker-lower-third"
+    },
+    {
+      "slug": "bs-motion-aroll-grid-dock-dual-bars",
+      "name": "Skillry Motion · Presenter Grid Dock Bars",
+      "group": "motion",
+      "category": "Talking-Head & Overlays",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-aroll-grid-dock-dual-bars",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-aroll-grid-dock-dual-bars"
+    },
+    {
+      "slug": "bs-motion-numbered-logo-leaderboard-card",
+      "name": "Skillry Motion · Top Five Logo Leaderboard",
+      "group": "motion",
+      "category": "Talking-Head & Overlays",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-numbered-logo-leaderboard-card",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-numbered-logo-leaderboard-card"
+    },
+    {
+      "slug": "bs-motion-lower-third-glass-trio-cards",
+      "name": "Skillry Motion · Glass Lower Third Trio",
+      "group": "motion",
+      "category": "Talking-Head & Overlays",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-lower-third-glass-trio-cards",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-lower-third-glass-trio-cards"
+    },
+    {
+      "slug": "bs-motion-numbered-step-pill-callout",
+      "name": "Skillry Motion · Numbered Step Pill",
+      "group": "motion",
+      "category": "Talking-Head & Overlays",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-numbered-step-pill-callout",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-numbered-step-pill-callout"
+    },
+    {
+      "slug": "bs-motion-type-wall-checklist",
+      "name": "Skillry Motion · Checklist on the Wall",
+      "group": "motion",
+      "category": "Talking-Head & Overlays",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-type-wall-checklist",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-type-wall-checklist"
+    },
+    {
+      "slug": "bs-motion-type-behind-subject",
+      "name": "Skillry Motion · Title Behind Subject",
+      "group": "motion",
+      "category": "Talking-Head & Overlays",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-type-behind-subject",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-type-behind-subject"
+    },
+    {
+      "slug": "bs-heading-smash-title",
+      "name": "Skillry Motion · Smash Title",
+      "group": "motion",
       "category": "Typography",
       "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-type-title-takeover",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-type-title-takeover"
+      "path": "skills/bs-heading-smash-title",
+      "previewUrl": "https://skillry.dev/skills/bs-heading-smash-title"
     },
     {
-      "slug": "bs-creatormotion-cards-action-checklist",
-      "name": "CreatorMotion · Synchronized Action Checklist",
-      "group": "creatormotion",
-      "category": "Cards & Lists",
+      "slug": "bs-motion-clean-kpi-quad-strip",
+      "name": "Skillry Motion · KPI Quad Strip",
+      "group": "motion",
+      "category": "Data & Charts",
       "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-cards-action-checklist",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-cards-action-checklist"
+      "path": "skills/bs-motion-clean-kpi-quad-strip",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-clean-kpi-quad-strip"
     },
     {
-      "slug": "bs-creatormotion-type-keyword-caption",
-      "name": "CreatorMotion · Keyword Caption Build",
-      "group": "creatormotion",
+      "slug": "bs-motion-five-phone-coverflow-fan",
+      "name": "Skillry Motion · Five Phone Fan",
+      "group": "motion",
+      "category": "UI & Product",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-five-phone-coverflow-fan",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-five-phone-coverflow-fan"
+    },
+    {
+      "slug": "bs-motion-stacked-column-share-shift",
+      "name": "Skillry Motion · Share Shift Stacked Columns",
+      "group": "motion",
+      "category": "Data & Charts",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-stacked-column-share-shift",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-stacked-column-share-shift"
+    },
+    {
+      "slug": "bs-motion-two-column-comment-montage",
+      "name": "Skillry Motion · Two-Column Comment Wall",
+      "group": "motion",
+      "category": "Diagrams & Explainers",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-two-column-comment-montage",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-two-column-comment-montage"
+    },
+    {
+      "slug": "bs-motion-aerial-year-pill-stamp",
+      "name": "Skillry Motion · Year Pill Era Ruler",
+      "group": "motion",
+      "category": "Chapters & Transitions",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-aerial-year-pill-stamp",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-aerial-year-pill-stamp"
+    },
+    {
+      "slug": "bs-motion-cards-folder-grid",
+      "name": "Skillry Motion · Folder Grid Filing",
+      "group": "motion",
+      "category": "Diagrams & Explainers",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-cards-folder-grid",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-cards-folder-grid"
+    },
+    {
+      "slug": "bs-motion-chapter-label-stack",
+      "name": "Skillry Motion · Chapter Label Stack",
+      "group": "motion",
+      "category": "Chapters & Transitions",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-chapter-label-stack",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-chapter-label-stack"
+    },
+    {
+      "slug": "bs-motion-comparison-calculation-roi",
+      "name": "Skillry Motion · Calculation to Return",
+      "group": "motion",
+      "category": "Data & Charts",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-comparison-calculation-roi",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-comparison-calculation-roi"
+    },
+    {
+      "slug": "bs-motion-comparison-feature-matrix",
+      "name": "Skillry Motion · Feature Matrix Reveal",
+      "group": "motion",
+      "category": "Data & Charts",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-comparison-feature-matrix",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-comparison-feature-matrix"
+    },
+    {
+      "slug": "bs-motion-diagram-branch-reveal",
+      "name": "Skillry Motion · Branch by Branch",
+      "group": "motion",
+      "category": "Diagrams & Explainers",
+      "usesSkillryApi": false,
+      "path": "skills/bs-motion-diagram-branch-reveal",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-diagram-branch-reveal"
+    },
+    {
+      "slug": "bs-motion-type-copy-correction",
+      "name": "Skillry Motion · Copy Card Correction",
+      "group": "motion",
       "category": "Typography",
       "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-type-keyword-caption",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-type-keyword-caption"
+      "path": "skills/bs-motion-type-copy-correction",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-type-copy-correction"
     },
     {
-      "slug": "bs-creatormotion-type-topic-cloud",
-      "name": "CreatorMotion · Topic Cloud Behind Presenter",
-      "group": "creatormotion",
-      "category": "Typography",
+      "slug": "bs-motion-cta-hardware-key-pro",
+      "name": "Skillry Motion · Living Wordmark",
+      "group": "motion",
+      "category": "Launch & CTA",
       "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-type-topic-cloud",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-type-topic-cloud"
-    },
-    {
-      "slug": "bs-creatormotion-split-phone-callouts",
-      "name": "CreatorMotion · Phone Feature Callouts",
-      "group": "creatormotion",
-      "category": "Split Screen",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-split-phone-callouts",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-split-phone-callouts"
-    },
-    {
-      "slug": "bs-creatormotion-spotlight-region-callout",
-      "name": "CreatorMotion · Region Callout",
-      "group": "creatormotion",
-      "category": "Spotlight",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-spotlight-region-callout",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-spotlight-region-callout"
-    },
-    {
-      "slug": "bs-creatormotion-split-chart-swap",
-      "name": "CreatorMotion · Chart Presenter Swap",
-      "group": "creatormotion",
-      "category": "Split Screen",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-split-chart-swap",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-split-chart-swap"
-    },
-    {
-      "slug": "bs-creatormotion-cards-chat-stack",
-      "name": "CreatorMotion · Chat Message Stack",
-      "group": "creatormotion",
-      "category": "Cards & Lists",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-cards-chat-stack",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-cards-chat-stack"
-    },
-    {
-      "slug": "bs-creatormotion-type-question-bubble",
-      "name": "CreatorMotion · Question Bubble Pause",
-      "group": "creatormotion",
-      "category": "Typography",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-type-question-bubble",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-type-question-bubble"
-    },
-    {
-      "slug": "bs-creatormotion-comparison-paired-swap",
-      "name": "CreatorMotion · Paired Result Swap",
-      "group": "creatormotion",
-      "category": "Comparison",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-comparison-paired-swap",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-comparison-paired-swap"
-    },
-    {
-      "slug": "bs-creatormotion-type-copy-correction",
-      "name": "CreatorMotion · Copy Card Correction",
-      "group": "creatormotion",
-      "category": "Typography",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-type-copy-correction",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-type-copy-correction"
-    },
-    {
-      "slug": "bs-creatormotion-diagram-decompose-scan",
-      "name": "CreatorMotion · Decompose and Scan",
-      "group": "creatormotion",
-      "category": "Diagram",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-diagram-decompose-scan",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-diagram-decompose-scan"
-    },
-    {
-      "slug": "bs-creatormotion-spotlight-metric-to-detail",
-      "name": "CreatorMotion · Metric to Interface Detail",
-      "group": "creatormotion",
-      "category": "Spotlight",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-spotlight-metric-to-detail",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-spotlight-metric-to-detail"
-    },
-    {
-      "slug": "bs-creatormotion-pip-chat-response",
-      "name": "CreatorMotion · Chat Response Presenter",
-      "group": "creatormotion",
-      "category": "Picture-in-Picture",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-pip-chat-response",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-pip-chat-response"
-    },
-    {
-      "slug": "bs-creatormotion-chapter-title-stamp",
-      "name": "CreatorMotion · Chapter Title Stamp",
-      "group": "creatormotion",
-      "category": "Chapter",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-chapter-title-stamp",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-chapter-title-stamp"
-    },
-    {
-      "slug": "bs-creatormotion-diagram-timeline-nodes",
-      "name": "CreatorMotion · Timeline Node Reveal",
-      "group": "creatormotion",
-      "category": "Diagram",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-diagram-timeline-nodes",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-diagram-timeline-nodes"
-    },
-    {
-      "slug": "bs-creatormotion-cards-card-counter",
-      "name": "CreatorMotion · Accumulating Cards and Counter",
-      "group": "creatormotion",
-      "category": "Cards & Lists",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-cards-card-counter",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-cards-card-counter"
-    },
-    {
-      "slug": "bs-creatormotion-collage-evidence-summary",
-      "name": "CreatorMotion · Evidence Wall Summary",
-      "group": "creatormotion",
-      "category": "Collage",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-collage-evidence-summary",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-collage-evidence-summary"
-    },
-    {
-      "slug": "bs-creatormotion-chapter-character-reveal",
-      "name": "CreatorMotion · Chapter Character Reveal",
-      "group": "creatormotion",
-      "category": "Chapter",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-chapter-character-reveal",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-chapter-character-reveal"
-    },
-    {
-      "slug": "bs-creatormotion-transition-polygon-wipe",
-      "name": "CreatorMotion · Polygon Scene Wipe",
-      "group": "creatormotion",
-      "category": "Transition",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-transition-polygon-wipe",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-transition-polygon-wipe"
-    },
-    {
-      "slug": "bs-creatormotion-comparison-calculation-roi",
-      "name": "CreatorMotion · Calculation to Return",
-      "group": "creatormotion",
-      "category": "Comparison",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-comparison-calculation-roi",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-comparison-calculation-roi"
-    },
-    {
-      "slug": "bs-creatormotion-comparison-line-trend",
-      "name": "CreatorMotion · Line and Trend Draw",
-      "group": "creatormotion",
-      "category": "Comparison",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-comparison-line-trend",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-comparison-line-trend"
-    },
-    {
-      "slug": "bs-creatormotion-comparison-feature-matrix",
-      "name": "CreatorMotion · Feature Matrix Reveal",
-      "group": "creatormotion",
-      "category": "Comparison",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-comparison-feature-matrix",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-comparison-feature-matrix"
-    },
-    {
-      "slug": "bs-creatormotion-diagram-cycle-build",
-      "name": "CreatorMotion · Cycle Build and Close",
-      "group": "creatormotion",
-      "category": "Diagram",
-      "usesSkillryApi": false,
-      "path": "skills/bs-creatormotion-diagram-cycle-build",
-      "previewUrl": "https://skillry.dev/skills/bs-creatormotion-diagram-cycle-build"
-    },
-    {
-      "slug": "bs-launchmotion-prompt-find-crumbles-ink",
-      "name": "LaunchMotion · Ink Dust Crumble",
-      "group": "launchmotion",
-      "category": "Prompt Hook",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-prompt-find-crumbles-ink",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-prompt-find-crumbles-ink"
-    },
-    {
-      "slug": "bs-launchmotion-data-copper-device-orbits",
-      "name": "LaunchMotion · Portfolio Ring",
-      "group": "launchmotion",
-      "category": "Data & Metrics",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-data-copper-device-orbits",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-data-copper-device-orbits"
-    },
-    {
-      "slug": "bs-launchmotion-reveal-laptop-phone-terminal",
-      "name": "LaunchMotion · Every Device",
-      "group": "launchmotion",
-      "category": "Product Reveal",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-reveal-laptop-phone-terminal",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-reveal-laptop-phone-terminal"
-    },
-    {
-      "slug": "bs-launchmotion-cta-brush-wipe-sunset",
-      "name": "LaunchMotion · Brush Wipe Finale",
-      "group": "launchmotion",
-      "category": "CTA Finale",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-cta-brush-wipe-sunset",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-cta-brush-wipe-sunset"
-    },
-    {
-      "slug": "bs-launchmotion-flow-galaxy-collapses-black",
-      "name": "LaunchMotion · Rocket Liftoff",
-      "group": "launchmotion",
-      "category": "Workflow",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-flow-galaxy-collapses-black",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-flow-galaxy-collapses-black"
-    },
-    {
-      "slug": "bs-launchmotion-type-demonstrate-parameter-system",
-      "name": "LaunchMotion · Dot Grid Moods",
-      "group": "launchmotion",
-      "category": "Typography",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-type-demonstrate-parameter-system",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-type-demonstrate-parameter-system"
-    },
-    {
-      "slug": "bs-launchmotion-grid-angle-moodboards-hard",
-      "name": "LaunchMotion · Moodboard Snap",
-      "group": "launchmotion",
-      "category": "Grid & Wall",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-grid-angle-moodboards-hard",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-grid-angle-moodboards-hard"
-    },
-    {
-      "slug": "bs-launchmotion-ui-agent-shortlists-influencers",
-      "name": "LaunchMotion · Creator Outreach",
-      "group": "launchmotion",
-      "category": "UI Close-up",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-ui-agent-shortlists-influencers",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-ui-agent-shortlists-influencers"
-    },
-    {
-      "slug": "bs-launchmotion-grid-social-proof-wall",
-      "name": "LaunchMotion · Social Proof Wall",
-      "group": "launchmotion",
-      "category": "Grid & Wall",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-grid-social-proof-wall",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-grid-social-proof-wall"
-    },
-    {
-      "slug": "bs-launchmotion-ui-tilted-wall-lifestyle",
-      "name": "LaunchMotion · Tilted Photo Wall",
-      "group": "launchmotion",
-      "category": "UI Close-up",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-ui-tilted-wall-lifestyle",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-ui-tilted-wall-lifestyle"
-    },
-    {
-      "slug": "bs-launchmotion-cta-camera-pulls-back",
-      "name": "LaunchMotion · Gallery Pull-back",
-      "group": "launchmotion",
-      "category": "CTA Finale",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-cta-camera-pulls-back",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-cta-camera-pulls-back"
-    },
-    {
-      "slug": "bs-launchmotion-ui-warp-tunnel-verbs",
-      "name": "LaunchMotion · Warp Tunnel",
-      "group": "launchmotion",
-      "category": "UI Close-up",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-ui-warp-tunnel-verbs",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-ui-warp-tunnel-verbs"
-    },
-    {
-      "slug": "bs-launchmotion-cta-closing-offer-agent",
-      "name": "LaunchMotion · Agent Sign-off",
-      "group": "launchmotion",
-      "category": "CTA Finale",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-cta-closing-offer-agent",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-cta-closing-offer-agent"
-    },
-    {
-      "slug": "bs-launchmotion-cta-approach-call-action",
-      "name": "LaunchMotion · CTA Click",
-      "group": "launchmotion",
-      "category": "CTA Finale",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-cta-approach-call-action",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-cta-approach-call-action"
-    },
-    {
-      "slug": "bs-launchmotion-data-corner-radius-drag",
-      "name": "LaunchMotion · Corner Radius Drag",
-      "group": "launchmotion",
-      "category": "Data & Metrics",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-data-corner-radius-drag",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-data-corner-radius-drag"
-    },
-    {
-      "slug": "bs-launchmotion-flow-files-organize-themselves",
-      "name": "LaunchMotion · Photo Folders",
-      "group": "launchmotion",
-      "category": "Workflow",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-flow-files-organize-themselves",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-flow-files-organize-themselves"
-    },
-    {
-      "slug": "bs-launchmotion-cta-finish-prompt-hand",
-      "name": "LaunchMotion · Prompt to Button",
-      "group": "launchmotion",
-      "category": "CTA Finale",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-cta-finish-prompt-hand",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-cta-finish-prompt-hand"
-    },
-    {
-      "slug": "bs-launchmotion-ui-you-keep-control",
-      "name": "LaunchMotion · Autopilot Switch",
-      "group": "launchmotion",
-      "category": "UI Close-up",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-ui-you-keep-control",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-ui-you-keep-control"
-    },
-    {
-      "slug": "bs-launchmotion-data-content-sources-dragged",
-      "name": "LaunchMotion · Wired Sources",
-      "group": "launchmotion",
-      "category": "Data & Metrics",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-data-content-sources-dragged",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-data-content-sources-dragged"
-    },
-    {
-      "slug": "bs-launchmotion-grid-pan-settles-embroidered",
-      "name": "LaunchMotion · Gallery Style Pan",
-      "group": "launchmotion",
-      "category": "Grid & Wall",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-grid-pan-settles-embroidered",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-grid-pan-settles-embroidered"
-    },
-    {
-      "slug": "bs-launchmotion-data-channel-badges-orbit",
-      "name": "LaunchMotion · Model Badge Bloom",
-      "group": "launchmotion",
-      "category": "Data & Metrics",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-data-channel-badges-orbit",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-data-channel-badges-orbit"
-    },
-    {
-      "slug": "bs-launchmotion-ui-research-evidence-recreated",
-      "name": "LaunchMotion · Ad Remake",
-      "group": "launchmotion",
-      "category": "UI Close-up",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-ui-research-evidence-recreated",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-ui-research-evidence-recreated"
-    },
-    {
-      "slug": "bs-launchmotion-ui-blueprint-flash-authored",
-      "name": "LaunchMotion · Dot to Design",
-      "group": "launchmotion",
-      "category": "UI Close-up",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-ui-blueprint-flash-authored",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-ui-blueprint-flash-authored"
-    },
-    {
-      "slug": "bs-launchmotion-flow-presenter-slashes-out",
-      "name": "LaunchMotion · Presenter Shift",
-      "group": "launchmotion",
-      "category": "Workflow",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-flow-presenter-slashes-out",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-flow-presenter-slashes-out"
-    },
-    {
-      "slug": "bs-launchmotion-grid-what-will-you",
-      "name": "LaunchMotion · Hard-Cut Montage",
-      "group": "launchmotion",
-      "category": "Grid & Wall",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-grid-what-will-you",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-grid-what-will-you"
-    },
-    {
-      "slug": "bs-launchmotion-reveal-headline-generated-image",
-      "name": "LaunchMotion · Typed Scene",
-      "group": "launchmotion",
-      "category": "Product Reveal",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-reveal-headline-generated-image",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-reveal-headline-generated-image"
-    },
-    {
-      "slug": "bs-launchmotion-prompt-waiting-guessing-forgetting",
-      "name": "LaunchMotion · Pain Words Crossed",
-      "group": "launchmotion",
-      "category": "Prompt Hook",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-prompt-waiting-guessing-forgetting",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-prompt-waiting-guessing-forgetting"
-    },
-    {
-      "slug": "bs-launchmotion-reveal-sketch-pod-snaps",
-      "name": "LaunchMotion · Sketch to Scene",
-      "group": "launchmotion",
-      "category": "Product Reveal",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-reveal-sketch-pod-snaps",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-reveal-sketch-pod-snaps"
-    },
-    {
-      "slug": "bs-launchmotion-type-opening-identity-handoff",
-      "name": "LaunchMotion · Name Roll",
-      "group": "launchmotion",
-      "category": "Typography",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-type-opening-identity-handoff",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-type-opening-identity-handoff"
-    },
-    {
-      "slug": "bs-launchmotion-prompt-whip-submit-smear",
-      "name": "LaunchMotion · Prompt Whip-Pan",
-      "group": "launchmotion",
-      "category": "Prompt Hook",
-      "usesSkillryApi": false,
-      "path": "skills/bs-launchmotion-prompt-whip-submit-smear",
-      "previewUrl": "https://skillry.dev/skills/bs-launchmotion-prompt-whip-submit-smear"
+      "path": "skills/bs-motion-cta-hardware-key-pro",
+      "previewUrl": "https://skillry.dev/skills/bs-motion-cta-hardware-key-pro"
     },
     {
       "slug": "bs-paper-cutout-story-video",

@@ -198,4 +198,4 @@ own folder with the same `beats.json`, and render it with the same
 This skill is part of the open-source free skills collection from [Skillry](https://skillry.dev).
 
 - Get a Skillry API key for one-click media generation or explore the full catalog at [skillry.dev](https://skillry.dev).
-- Connect Skillry MCP or browse all 87 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)
+- Connect Skillry MCP or browse all 53 free skills: `npx --yes skillry-cli@latest mcp` · [github.com/yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)

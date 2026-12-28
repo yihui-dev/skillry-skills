@@ -1,0 +1,131 @@
+{
+  "version": "4.2.0",
+  "total": 1,
+  "counts": {
+    "cm": 1,
+    "needs_presenter": 0,
+    "broll_fit": {
+      "A": 1
+    }
+  },
+  "categories": {
+    "diagram": "Diagrams"
+  },
+  "items": [
+    {
+      "index": 302,
+      "slug": "bs-motion-diagram-branch-reveal",
+      "source_type": "cm",
+      "family": "CreatorMotion",
+      "name": "Branch by Branch",
+      "cat": "diagram",
+      "layer": "full",
+      "desc": "One root splits into branches that draw and land one at a time. Use it for breakdowns or repurposing.",
+      "default_style": "pitch-neon-lime",
+      "needs_presenter": false,
+      "merged_from": [],
+      "origin_style": "ice-blue-lab",
+      "beats": [
+        "concept",
+        "steps"
+      ],
+      "render": "local",
+      "broll_fit": "A",
+      "fit_note": "Use one parent for the actual alternatives. Give each result its own path and distinguish optional branches explicitly.",
+      "shape": {
+        "items": 4,
+        "nums": 0,
+        "textKeys": 0,
+        "imageSlots": [],
+        "duration": 7,
+        "longestText": 13,
+        "totalText": 51,
+        "needsSource": false,
+        "requires": [
+          "roots",
+          "branches"
+        ],
+        "optionalCopy": [],
+        "uses": "none",
+        "requiredImages": [],
+        "optionalImages": [],
+        "limits": {
+          "branches": [
+            1,
+            5
+          ]
+        },
+        "params": [],
+        "exact": false
+      },
+      "mode": "parametric",
+      "aspects": [
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4"
+      ],
+      "direction": {
+        "id": 302,
+        "terms": [
+          "branching outcomes",
+          "branch by branch"
+        ],
+        "role": "plan",
+        "frame": "diagram",
+        "background": "plain",
+        "alternate": "plain",
+        "portrait": "native",
+        "move": "Start close on the source line while a tapering limb grows under it, then pull back with the tip. Each word opens from its own twig and the twig bends under the weight, so nothing lands on a dead line. Keep the last shoot late. Set verified to false on a branch to omit its check, connectorStyle to dashed for planned branches, rootShift to false for a fixed frame.",
+        "sync": "Start from the parent. Name an outcome only as its branch reaches the endpoint.",
+        "light": {
+          "wide": "r",
+          "tall": "r",
+          "cue": 0.62,
+          "span": 5.67,
+          "action": "branch tips become visible"
+        },
+        "settings": [
+          "grid",
+          "plain",
+          "draft",
+          "plain",
+          "draft",
+          "dots",
+          "rules",
+          "stage",
+          "plain",
+          "linen",
+          "plain",
+          "paper",
+          "print",
+          "metal",
+          "contour",
+          "grid"
+        ]
+      }
+    }
+  ],
+  "styles": {
+    "default": "pitch-neon-lime",
+    "light": "frosted-white",
+    "choices": [
+      "black-grid-white",
+      "pure-bw",
+      "dark-yellow-grid",
+      "frosted-white",
+      "craft-green-mat",
+      "ice-blue-lab",
+      "wallstreet-crimson-gold",
+      "sandbox-mint-stack",
+      "pitch-neon-lime",
+      "walnut-studio-cyan",
+      "noir-crimson-spec",
+      "paper-ink-orange",
+      "grunge-vintage-sand",
+      "studio-silver-noir",
+      "cobalt-course",
+      "terracotta-desk-grid"
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "version": "4.2.0",
+  "total": 1,
+  "counts": {
+    "new": 1,
+    "needs_presenter": 1,
+    "broll_fit": {
+      "A": 1
+    }
+  },
+  "categories": {
+    "overlay": "Talking-head animations"
+  },
+  "items": [
+    {
+      "index": 118,
+      "slug": "bs-motion-aroll-grid-dock-dual-bars",
+      "source_type": "new",
+      "family": "Motion",
+      "name": "Presenter Grid Dock Bars",
+      "cat": "overlay",
+      "layer": "overlay",
+      "desc": "A gridded dock slides up under the presenter while two bars compare a pair of numbers.",
+      "default_style": "pitch-neon-lime",
+      "needs_presenter": true,
+      "merged_from": [],
+      "origin_style": "studio-silver-noir",
+      "beats": [
+        "presenter",
+        "chart"
+      ],
+      "render": "local",
+      "broll_fit": "A",
+      "fit_note": "Bring measured bars into a speaker shot. Reframe the face inside the remaining video above the rising chart.",
+      "shape": {
+        "items": 2,
+        "nums": 5,
+        "textKeys": 1,
+        "imageSlots": [],
+        "duration": 6.2,
+        "longestText": 21,
+        "totalText": 71,
+        "needsSource": false,
+        "requires": [
+          "kicker",
+          "deltaBadge",
+          "bars"
+        ],
+        "optionalCopy": [],
+        "uses": "presenter",
+        "requiredImages": [],
+        "optionalImages": [],
+        "limits": {
+          "bars": [
+            1,
+            2
+          ]
+        },
+        "params": [],
+        "exact": false
+      },
+      "mode": "parametric",
+      "aspects": [
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4"
+      ],
+      "direction": {
+        "id": 118,
+        "terms": [
+          "chart below the speaker",
+          "chart under"
+        ],
+        "role": "sequence",
+        "frame": "rail",
+        "background": "grid",
+        "alternate": "grid",
+        "portrait": "native",
+        "move": "Two tracks cross the frame in front of the speaker's chest and race on one shared scale. Both run together, the smaller value stops, the larger keeps going and the scale stretches with it. The figure rides the front end of its bar. Stamp the supplied difference into the gap last. Never give the shorter bar a false minimum.",
+        "sync": "Let the chart rise as the speaker yields space. Keep the face and the relevant value visible together.",
+        "light": {
+          "wide": "e",
+          "tall": "s",
+          "cue": 0.62,
+          "span": 5.02,
+          "action": "speaker makes space for the comparison"
+        },
+        "settings": [
+          "grid",
+          "grid",
+          "grid",
+          "grid",
+          "grid",
+          "grid",
+          "grid",
+          "grid",
+          "grid",
+          "grid",
+          "grid",
+          "grid",
+          "grid",
+          "grid",
+          "grid",
+          "grid"
+        ]
+      }
+    }
+  ],
+  "styles": {
+    "default": "pitch-neon-lime",
+    "light": "frosted-white",
+    "choices": [
+      "black-grid-white",
+      "pure-bw",
+      "dark-yellow-grid",
+      "frosted-white",
+      "craft-green-mat",
+      "ice-blue-lab",
+      "wallstreet-crimson-gold",
+      "sandbox-mint-stack",
+      "pitch-neon-lime",
+      "walnut-studio-cyan",
+      "noir-crimson-spec",
+      "paper-ink-orange",
+      "grunge-vintage-sand",
+      "studio-silver-noir",
+      "cobalt-course",
+      "terracotta-desk-grid"
+    ]
+  }
+}
